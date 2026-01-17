@@ -1,0 +1,316 @@
+'use client';
+
+import { motion, useScroll, useTransform } from 'framer-motion';
+import { useRef, useState, useEffect } from 'react';
+
+export default function Hero() {
+  const sectionRef = useRef<HTMLElement>(null);
+  const { scrollYProgress } = useScroll({
+    target: sectionRef,
+    offset: ['start start', 'end start']
+  });
+
+  const y = useTransform(scrollYProgress, [0, 1], ['0%', '50%']);
+  const opacity = useTransform(scrollYProgress, [0, 1], [1, 0]);
+
+  const stats = [
+    { value: '10,000+', label: 'Active Students', icon: '👥' },
+    { value: '4.9/5', label: 'Average Rating', icon: '⭐' },
+    { value: '100+', label: 'Hours of Content', icon: '📚' },
+  ];
+
+  // Floating particles
+  const particles = Array.from({ length: 20 }, (_, i) => i);
+  
+  // Get window dimensions safely
+  const [dimensions, setDimensions] = useState({ width: 1920, height: 1080 });
+  
+  useEffect(() => {
+    const updateDimensions = () => {
+      setDimensions({
+        width: window.innerWidth,
+        height: window.innerHeight
+      });
+    };
+    
+    updateDimensions();
+    window.addEventListener('resize', updateDimensions);
+    return () => window.removeEventListener('resize', updateDimensions);
+  }, []);
+
+  return (
+    <section 
+      ref={sectionRef}
+      className="relative min-h-screen flex items-center justify-center bg-gradient-to-b from-black via-gray-900 to-black overflow-hidden"
+    >
+      {/* Enhanced Animated background elements */}
+      <div className="absolute inset-0 overflow-hidden">
+        {/* Floating particles */}
+        {particles.map((i) => (
+          <motion.div
+            key={i}
+            initial={{
+              x: Math.random() * dimensions.width,
+              y: Math.random() * dimensions.height,
+              opacity: 0
+            }}
+            animate={{
+              y: [null, Math.random() * dimensions.height],
+              x: [null, Math.random() * dimensions.width],
+              opacity: [0, 0.3, 0],
+            }}
+            transition={{
+              duration: Math.random() * 10 + 10,
+              repeat: Infinity,
+              delay: Math.random() * 5,
+              ease: 'linear'
+            }}
+            className="absolute w-2 h-2 bg-green-400 rounded-full blur-sm"
+          />
+        ))}
+
+        <motion.div
+          animate={{
+            scale: [1, 1.3, 1],
+            opacity: [0.2, 0.6, 0.2],
+            x: [0, 50, 0],
+            y: [0, 30, 0],
+          }}
+          transition={{
+            duration: 8,
+            repeat: Infinity,
+            ease: 'easeInOut',
+          }}
+          className="absolute top-20 left-20 w-72 h-72 bg-green-500 rounded-full blur-3xl"
+        />
+        <motion.div
+          animate={{
+            scale: [1.2, 1, 1.2],
+            opacity: [0.2, 0.6, 0.2],
+            x: [0, -50, 0],
+            y: [0, -30, 0],
+          }}
+          transition={{
+            duration: 10,
+            repeat: Infinity,
+            ease: 'easeInOut',
+          }}
+          className="absolute bottom-20 right-20 w-96 h-96 bg-green-400 rounded-full blur-3xl"
+        />
+        <motion.div
+          animate={{
+            scale: [1, 1.5, 1],
+            opacity: [0.1, 0.4, 0.1],
+            rotate: [0, 180, 360],
+          }}
+          transition={{
+            duration: 15,
+            repeat: Infinity,
+            ease: 'linear',
+          }}
+          className="absolute top-1/2 left-1/2 w-64 h-64 bg-green-600 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2"
+        />
+      </div>
+
+      <motion.div 
+        style={{ y, opacity }}
+        className="container mx-auto px-4 py-20 relative z-10"
+      >
+        <div className="text-center">
+          {/* Limited Time Offer Banner with pulse effect */}
+          <motion.div
+            initial={{ opacity: 0, y: -20, scale: 0.8 }}
+            animate={{ 
+              opacity: 1, 
+              y: 0, 
+              scale: 1,
+            }}
+            transition={{ 
+              duration: 0.6,
+              type: 'spring',
+              stiffness: 100
+            }}
+            whileHover={{ scale: 1.1, y: -5 }}
+            className="inline-flex items-center gap-2 bg-green-500/20 border-2 border-green-500/70 rounded-full px-6 py-3 mb-8 backdrop-blur-sm relative overflow-hidden group"
+          >
+            <motion.div
+              animate={{ rotate: [0, 360] }}
+              transition={{ duration: 2, repeat: Infinity, ease: 'linear' }}
+              className="text-2xl"
+            >
+              🚀
+            </motion.div>
+            <motion.span
+              animate={{ 
+                textShadow: [
+                  '0 0 0px rgba(74, 222, 128, 0)',
+                  '0 0 10px rgba(74, 222, 128, 0.8)',
+                  '0 0 0px rgba(74, 222, 128, 0)'
+                ]
+              }}
+              transition={{ duration: 2, repeat: Infinity }}
+              className="text-white font-bold text-lg"
+            >
+              Limited Time Offer - 40% Off
+            </motion.span>
+            <motion.div
+              className="absolute inset-0 bg-gradient-to-r from-transparent via-green-500/30 to-transparent"
+              animate={{ x: ['-100%', '100%'] }}
+              transition={{ duration: 2, repeat: Infinity, repeatDelay: 1 }}
+            />
+          </motion.div>
+
+          {/* Main Headline with typewriter effect */}
+          <motion.h1
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
+            className="text-6xl md:text-8xl font-bold mb-4"
+          >
+            <motion.span
+              initial={{ opacity: 0, x: -50 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8, delay: 0.4 }}
+              className="text-green-400 inline-block"
+              whileHover={{ 
+                scale: 1.05,
+                textShadow: '0 0 30px rgba(74, 222, 128, 0.8)'
+              }}
+            >
+              Master the Stock Market
+            </motion.span>
+            <br />
+            <motion.span
+              initial={{ opacity: 0, x: 50 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8, delay: 0.6 }}
+              className="text-white inline-block"
+              whileHover={{ 
+                scale: 1.05,
+                textShadow: '0 0 30px rgba(255, 255, 255, 0.5)'
+              }}
+            >
+              with DigiCore
+            </motion.span>
+          </motion.h1>
+
+          {/* Sub-headline */}
+          <motion.p
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.8 }}
+            className="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto mb-12 leading-relaxed"
+          >
+            Transform your trading journey with proven strategies, expert mentorship, and a comprehensive curriculum designed for success.
+          </motion.p>
+
+          {/* CTA Buttons with enhanced effects */}
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 1 }}
+            className="flex flex-col sm:flex-row gap-4 justify-center mb-16"
+          >
+            <motion.button
+              whileHover={{ 
+                scale: 1.1,
+                boxShadow: '0 0 40px rgba(74, 222, 128, 0.7)',
+                y: -3
+              }}
+              whileTap={{ scale: 0.95 }}
+              className="bg-green-500 hover:bg-green-600 text-white px-10 py-5 rounded-xl font-bold text-lg flex items-center gap-3 transition-all relative overflow-hidden group"
+            >
+              <motion.span
+                animate={{ x: [0, 5, 0] }}
+                transition={{ duration: 1.5, repeat: Infinity }}
+                className="text-2xl"
+              >
+                →
+              </motion.span>
+              <span>Enroll Now</span>
+              <motion.div
+                className="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent"
+                initial={{ x: '-100%' }}
+                whileHover={{ x: '100%' }}
+                transition={{ duration: 0.6 }}
+              />
+            </motion.button>
+            <motion.button
+              whileHover={{ 
+                scale: 1.1,
+                borderColor: '#4ade80',
+                backgroundColor: 'rgba(74, 222, 128, 0.1)',
+                y: -3
+              }}
+              whileTap={{ scale: 0.95 }}
+              className="bg-transparent border-2 border-green-500 text-green-500 hover:bg-green-500/10 px-10 py-5 rounded-xl font-bold text-lg transition-all relative overflow-hidden"
+            >
+              <motion.span
+                animate={{ opacity: [1, 0.5, 1] }}
+                transition={{ duration: 2, repeat: Infinity }}
+              >
+                Free Orientation
+              </motion.span>
+            </motion.button>
+          </motion.div>
+
+          {/* Statistics with counter animation */}
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 1.2 }}
+            className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto"
+          >
+            {stats.map((stat, index) => (
+              <motion.div
+                key={stat.label}
+                initial={{ opacity: 0, scale: 0.5, rotateY: -90 }}
+                animate={{ opacity: 1, scale: 1, rotateY: 0 }}
+                transition={{ 
+                  duration: 0.6, 
+                  delay: 1.3 + index * 0.15,
+                  type: 'spring',
+                  stiffness: 100
+                }}
+                whileHover={{ 
+                  scale: 1.15, 
+                  y: -10,
+                  rotateY: 5,
+                  z: 50
+                }}
+                className="text-center bg-gray-900/50 backdrop-blur-sm border border-green-500/30 rounded-2xl p-6 hover:border-green-500 transition-all cursor-pointer group"
+              >
+                <motion.div
+                  animate={{ 
+                    scale: [1, 1.2, 1],
+                    rotate: [0, 10, -10, 0]
+                  }}
+                  transition={{ 
+                    duration: 3, 
+                    repeat: Infinity,
+                    delay: index * 0.5
+                  }}
+                  className="text-4xl mb-3"
+                >
+                  {stat.icon}
+                </motion.div>
+                <motion.div
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  transition={{ delay: 1.5 + index * 0.15 }}
+                  className="text-4xl md:text-5xl font-bold text-green-400 mb-2"
+                >
+                  {stat.value}
+                </motion.div>
+                <div className="text-gray-400 text-lg group-hover:text-gray-300 transition-colors">
+                  {stat.label}
+                </div>
+              </motion.div>
+            ))}
+          </motion.div>
+        </div>
+      </motion.div>
+    </section>
+  );
+}
+
