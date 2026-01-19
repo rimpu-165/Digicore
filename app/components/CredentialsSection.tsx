@@ -130,7 +130,7 @@ export default function CredentialsSection() {
                 transition={{ delay: 0.8 }}
                 className="text-gray-300 text-lg leading-relaxed max-w-3xl mx-auto"
               >
-                Our programs are recognized across 50+ countries, making DigiCore one of the world's most respected trading academies.
+                Our operational playbooks are used across desks in 50+ countries, making Exactions &amp; Trade Operations a trusted partner for disciplined trade execution.
               </motion.p>
             </motion.div>
           </div>

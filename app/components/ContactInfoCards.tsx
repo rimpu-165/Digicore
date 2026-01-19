@@ -7,20 +7,20 @@ export default function ContactInfoCards() {
     {
       icon: '📧',
       title: 'Email Us',
-      info: 'exampl@gmail.com',
+      info: 'Evercrestcommercialbrokers@gmail.com',
       note: 'We reply within 24 hours',
     },
     {
       icon: '📞',
       title: 'Call Us',
-      info: '+91 99999999',
+      info: '+91 77778 00486',
       note: 'Mon - Sat, 10 AM - 6 PM IST',
     },
     {
       icon: '📍',
       title: 'Visit Us',
-      company: 'address.',
-      info: 'address',
+      company: 'Exactions & Trade Operations',
+      info: 'Dubai, UAE | Telegram: @EvercrestCommercialbrokers',
     },
   ];
 

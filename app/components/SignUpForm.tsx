@@ -86,7 +86,7 @@ export default function SignUpForm() {
                 transition={{ delay: 0.4 }}
                 className="text-4xl font-bold text-green-400 mb-2"
               >
-                Join DigiCore
+                Join Exactions &amp; Trade Operations
               </motion.h1>
               <motion.p
                 initial={{ opacity: 0 }}
@@ -94,7 +94,7 @@ export default function SignUpForm() {
                 transition={{ delay: 0.5 }}
                 className="text-gray-300 mb-8"
               >
-                Start your journey to financial success
+                Build with a desk that values precision, discipline, and clarity.
               </motion.p>
 
               <form onSubmit={handleSubmit} className="space-y-5">

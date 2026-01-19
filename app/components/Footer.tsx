@@ -7,10 +7,9 @@ export default function Footer() {
   const quickLinks = ['Home', 'Contact', 'FAQs'];
   const courseLinks = ['About Us', 'Courses', 'Blog', 'Stock Market Mastery', 'Technical Analysis Pro', 'Options Trading', 'Risk Management'];
   const socialIcons = [
-    { icon: '📘', name: 'Facebook', color: 'hover:text-blue-400' },
-    { icon: '🐦', name: 'Twitter', color: 'hover:text-cyan-400' },
-    { icon: '💼', name: 'LinkedIn', color: 'hover:text-blue-500' },
-    { icon: '📺', name: 'YouTube', color: 'hover:text-red-400' },
+    { icon: '📸', name: 'Instagram', color: 'hover:text-pink-400', href: 'https://instagram.com/evercrestcommercial' },
+    { icon: '📨', name: 'Telegram', color: 'hover:text-cyan-400', href: 'https://t.me/Evercrestfz' },
+    { icon: '▶️', name: 'YouTube', color: 'hover:text-red-400', href: 'https://youtube.com/results?search_query=Evercrest+commercial+brokers' },
   ];
 
   return (
@@ -52,35 +51,43 @@ export default function Footer() {
                 whileHover={{ scale: 1.05 }}
                 className="flex items-center gap-3 mb-4 cursor-pointer"
               >
-              <motion.div
-                animate={{ 
-                  boxShadow: [
-                    '0 0 0px rgba(74, 222, 128, 0)',
-                    '0 0 15px rgba(74, 222, 128, 0.5)',
-                    '0 0 0px rgba(74, 222, 128, 0)'
-                  ]
-                }}
-                transition={{ duration: 2, repeat: Infinity }}
-                className="w-12 h-12 bg-gradient-to-br from-green-400 to-green-600 rounded-lg flex items-center justify-center relative overflow-hidden"
-              >
                 <motion.div
-                  animate={{ rotate: 360 }}
-                  transition={{ duration: 3, repeat: Infinity, ease: 'linear' }}
-                  className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent"
-                />
-                <span className="text-white font-bold text-xl relative z-10">DC</span>
+                  animate={{ 
+                    boxShadow: [
+                      '0 0 0px rgba(74, 222, 128, 0)',
+                      '0 0 16px rgba(74, 222, 128, 0.55)',
+                      '0 0 0px rgba(74, 222, 128, 0)'
+                    ]
+                  }}
+                  transition={{ duration: 2.2, repeat: Infinity }}
+                  className="w-12 h-12 bg-gradient-to-br from-emerald-300 via-emerald-500 to-emerald-700 rounded-lg flex items-center justify-center relative overflow-hidden"
+                >
+                  <motion.div
+                    animate={{ rotate: 360 }}
+                    transition={{ duration: 4, repeat: Infinity, ease: 'linear' }}
+                    className="absolute inset-0 bg-gradient-to-r from-transparent via-white/15 to-transparent"
+                  />
+                  <div className="absolute inset-[18%] rounded-[6px] bg-black/25 blur-[2px]" />
+                  <span className="text-white font-extrabold text-lg tracking-tight relative z-10">E&T</span>
+                </motion.div>
+                <div className="flex flex-col">
+                  <span className="text-xs text-gray-400 tracking-wide">
+                    EXACTIONS &amp; TRADE OPERATIONS
+                  </span>
+                  <span className="text-green-400 font-bold text-xl leading-tight">
+                    Exactions &amp; Trade Operations
+                  </span>
+                </div>
               </motion.div>
-              <span className="text-green-400 font-bold text-xl">DigiCore</span>
-            </motion.div>
             </Link>
             <p className="text-gray-400 mb-4 text-sm leading-relaxed">
-              Empowering traders with industry-leading market education, tools, and strategies designed for long-term success.
+              Exactions &amp; Trade Operations partners with Evercrest Commercial Brokers to deliver precise execution, disciplined trade operations, and clear reporting for long-term growth.
             </p>
             <div className="flex gap-4">
               {socialIcons.map((social, index) => (
                 <motion.a
                   key={index}
-                  href="#"
+                  href={social.href}
                   initial={{ opacity: 0, scale: 0 }}
                   whileInView={{ opacity: 1, scale: 1 }}
                   viewport={{ once: true }}
@@ -206,26 +213,65 @@ export default function Footer() {
                 whileHover={{ x: 5, color: '#4ade80' }}
                 className="transition-colors cursor-pointer"
               >
-                    Digi Core  Builders
+                Exactions &amp; Trade Operations
               </motion.p>
               <motion.p
                 whileHover={{ x: 5, color: '#4ade80' }}
                 className="transition-colors cursor-pointer"
               >
-                address
+                Company Chiefs: Ravikant Modi &amp; Rakesh Panchal
               </motion.p>
               <motion.p
                 whileHover={{ x: 5, color: '#4ade80' }}
                 className="transition-colors cursor-pointer"
               >
-                Mobile No. - +91 999999999
+                Location: Dubai, UAE
               </motion.p>
               <motion.a
-                href="mailto:exampl@gmail.com"
+                href="tel:+917777800486"
                 whileHover={{ x: 5, color: '#4ade80' }}
-                className="transition-colors cursor-pointer hover:underline"
+                className="transition-colors cursor-pointer flex items-center gap-2"
               >
-                email@example.com
+                <span>📞</span>
+                <span>+91 77778 00486</span>
+              </motion.a>
+              <motion.a
+                href="mailto:Evercrestcommercialbrokers@gmail.com"
+                whileHover={{ x: 5, color: '#4ade80' }}
+                className="transition-colors cursor-pointer hover:underline flex items-center gap-2"
+              >
+                <span>✉️</span>
+                <span>Evercrestcommercialbrokers@gmail.com</span>
+              </motion.a>
+              <motion.a
+                href="https://instagram.com/evercrestcommercial"
+                target="_blank"
+                rel="noreferrer"
+                whileHover={{ x: 5, color: '#4ade80' }}
+                className="transition-colors cursor-pointer flex items-center gap-2"
+              >
+                <span>📸</span>
+                <span>@evercrestcommercial</span>
+              </motion.a>
+              <motion.a
+                href="https://t.me/Evercrestfz"
+                target="_blank"
+                rel="noreferrer"
+                whileHover={{ x: 5, color: '#4ade80' }}
+                className="transition-colors cursor-pointer flex items-center gap-2"
+              >
+                <span>📨</span>
+                <span>t.me/Evercrestfz / @EvercrestCommercialbrokers</span>
+              </motion.a>
+              <motion.a
+                href="https://youtube.com/results?search_query=Evercrest+Commercial+Brokers"
+                target="_blank"
+                rel="noreferrer"
+                whileHover={{ x: 5, color: '#4ade80' }}
+                className="transition-colors cursor-pointer flex items-center gap-2"
+              >
+                <span>▶️</span>
+                <span>Evercrest Commercial Brokers</span>
               </motion.a>
             </div>
           </motion.div>
@@ -253,7 +299,7 @@ export default function Footer() {
               Important Disclaimer
             </motion.h4>
             <p className="text-gray-400 text-sm leading-relaxed">
-              Results are based on individual effort, practice, and market conditions. DigiCore provides educational content only and does not provide financial or investment advice.
+              Results are based on individual effort, practice, and market conditions. Exactions &amp; Trade Operations and Evercrest Commercial Brokers provide educational and operational support only and do not provide financial or investment advice.
             </p>
           </div>
         </motion.div>
@@ -270,7 +316,7 @@ export default function Footer() {
             whileHover={{ scale: 1.05, color: '#4ade80' }}
             className="transition-colors"
           >
-            © 2026 DigiCore. All rights reserved.
+            © 2026 Exactions &amp; Trade Operations. All rights reserved.
           </motion.p>
           <div className="flex gap-6 mt-4 md:mt-0">
             {['Privacy Policy', 'Terms of Service', 'Refund Policy'].map((item, index) => (

@@ -13,8 +13,8 @@ export default function FAQAccordion() {
 
   const faqs: FAQItem[] = [
     {
-      question: 'What makes DigiCore different from other trading education platforms?',
-      answer: 'DigiCore combines cutting-edge technology, psychological discipline, and proven strategies to deliver the most advanced trading education available. We offer personalized mentorship, comprehensive curriculum, and a supportive community of traders.',
+      question: 'What makes Exactions & Trade Operations different?',
+      answer: 'We are an execution-first desk focused on disciplined trade operations. Every checklist, report, and route is optimized for clarity, control, and speed so strategies are followed exactly.',
     },
     {
       question: 'Do I need prior trading experience to enroll in your courses?',
@@ -50,7 +50,7 @@ export default function FAQAccordion() {
     },
     {
       question: 'What support is available if I have questions?',
-      answer: 'We provide multiple support channels including email support, WhatsApp chat, community forums, and scheduled Q&A sessions. Our support team typically responds within 24 hours.',
+      answer: 'Reach us via Evercrestcommercialbrokers@gmail.com, call +91 77778 00486, or message on Telegram @EvercrestCommercialbrokers. We aim to respond within 24 hours, faster for live trade matters.',
     },
   ];
 

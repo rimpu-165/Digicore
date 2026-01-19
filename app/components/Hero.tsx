@@ -1,7 +1,7 @@
 'use client';
 
 import { motion, useScroll, useTransform } from 'framer-motion';
-import { useRef, useState, useEffect } from 'react';
+import { useRef, useState, useEffect, useMemo } from 'react';
 
 export default function Hero() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -21,6 +21,22 @@ export default function Hero() {
 
   // Floating particles
   const particles = Array.from({ length: 20 }, (_, i) => i);
+  const seededRandom = (seed: number) => {
+    const x = Math.sin(seed) * 10000;
+    return x - Math.floor(x);
+  };
+  const particleConfigs = useMemo(
+    () =>
+      particles.map((i) => ({
+        startX: seededRandom(i + 1) * 100,
+        startY: seededRandom(i + 101) * 100,
+        endX: seededRandom(i + 201) * 100,
+        endY: seededRandom(i + 301) * 100,
+        duration: seededRandom(i + 401) * 10 + 10,
+        delay: seededRandom(i + 501) * 5,
+      })),
+    [particles]
+  );
   
   // Get window dimensions safely
   const [dimensions, setDimensions] = useState({ width: 1920, height: 1080 });
@@ -46,23 +62,23 @@ export default function Hero() {
       {/* Enhanced Animated background elements */}
       <div className="absolute inset-0 overflow-hidden">
         {/* Floating particles */}
-        {particles.map((i) => (
+        {particleConfigs.map((config, i) => (
           <motion.div
             key={i}
             initial={{
-              x: Math.random() * dimensions.width,
-              y: Math.random() * dimensions.height,
+              x: `calc(${config.startX}vw)`,
+              y: `calc(${config.startY}vh)`,
               opacity: 0
             }}
             animate={{
-              y: [null, Math.random() * dimensions.height],
-              x: [null, Math.random() * dimensions.width],
+              y: [`calc(${config.startY}vh)`, `calc(${config.endY}vh)`],
+              x: [`calc(${config.startX}vw)`, `calc(${config.endX}vw)`],
               opacity: [0, 0.3, 0],
             }}
             transition={{
-              duration: Math.random() * 10 + 10,
+              duration: config.duration,
               repeat: Infinity,
-              delay: Math.random() * 5,
+              delay: config.delay,
               ease: 'linear'
             }}
             className="absolute w-2 h-2 bg-green-400 rounded-full blur-sm"
@@ -160,7 +176,7 @@ export default function Hero() {
             />
           </motion.div>
 
-          {/* Main Headline with typewriter effect */}
+          {/* Main Headline with brand */}
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
@@ -177,7 +193,7 @@ export default function Hero() {
                 textShadow: '0 0 30px rgba(74, 222, 128, 0.8)'
               }}
             >
-              Master the Stock Market
+              Exactions &amp; Trade Operations
             </motion.span>
             <br />
             <motion.span
@@ -190,7 +206,7 @@ export default function Hero() {
                 textShadow: '0 0 30px rgba(255, 255, 255, 0.5)'
               }}
             >
-              with DigiCore
+              precision, reliability &amp; growth
             </motion.span>
           </motion.h1>
 
@@ -201,7 +217,7 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 0.8 }}
             className="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto mb-12 leading-relaxed"
           >
-            Transform your trading journey with proven strategies, expert mentorship, and a comprehensive curriculum designed for success.
+            Trade execution and operations made precise. We pair disciplined strategy, expert guidance, and reliable processes to keep every decision clear and confident.
           </motion.p>
 
           {/* CTA Buttons with enhanced effects */}

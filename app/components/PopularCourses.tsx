@@ -9,13 +9,13 @@ export default function PopularCourses() {
 
   const courses = [
     {
-      title: 'DigiCore SD Pro V12',
+      title: 'Exactions Ops Desk Suite',
       discount: '37% OFF',
       level: 'Intermediate to Advanced',
       rating: 4.8,
       reviews: 1200,
-      description: 'High precision TradingView based advanced trading software built on deep mathematical...',
-      features: ['Lifetime Access', '1,200 Students'],
+      description: 'Operations playbook, routing discipline, and live desk checklists to keep every trade compliant and on-plan.',
+      features: ['Lifetime Access', 'Desk Templates'],
       price: 29999,
       originalPrice: 47000,
       image: '💻',
@@ -28,7 +28,7 @@ export default function PopularCourses() {
       rating: 4.8,
       reviews: 1200,
       description: 'Master chart patterns, indicators, and technical analysis tools used by professional traders.',
-      features: ['30 hours', '4,200 Students'],
+      features: ['30 hours', '4,200 Learners'],
       price: 1999,
       originalPrice: 3600,
       image: '📊',

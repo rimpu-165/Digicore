@@ -15,8 +15,8 @@ export default function FAQSection() {
   const faqs: FAQItem[] = [
     {
       category: 'General',
-      question: 'What is DigiCore and what do you offer?',
-      answer: 'DigiCore is a leading trading education institute that provides comprehensive courses, advanced trading software, and expert mentorship to help traders master the stock market. We offer courses ranging from beginner to advanced levels, covering technical analysis, options trading, risk management, and more.',
+      question: 'What is Exactions & Trade Operations and what do you offer?',
+      answer: 'Exactions & Trade Operations is a disciplined trade execution and operations desk led by Ravikant Modi and Rakesh Panchal. We focus on precise execution, transparent reporting, and strategy-aligned support so every trade follows the rulebook.',
     },
     {
       category: 'Courses',
@@ -46,7 +46,7 @@ export default function FAQSection() {
     {
       category: 'Support',
       question: 'How can I get help if I have questions?',
-      answer: 'You can reach out to us through email at exampl@gmail.com, call us at +91 99999999, or use our WhatsApp support for immediate assistance. We also have a dedicated support group for enrolled students.',
+      answer: 'Email us at Evercrestcommercialbrokers@gmail.com, call +91 77778 00486, or ping us on Telegram at t.me/Evercrestfz (@EvercrestCommercialbrokers). We respond quickly during business hours and monitor urgent trade questions closely.',
     },
     {
       category: 'General',

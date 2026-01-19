@@ -78,7 +78,7 @@ export default function BlogHero() {
             transition={{ duration: 0.8, delay: 0.4 }}
             className="text-xl md:text-2xl text-gray-300 leading-relaxed mb-12"
           >
-            Expert analysis, trading strategies, and market insights from DigiCore's trading professionals.
+            Expert analysis, trading strategies, and market insights from the Exactions &amp; Trade Operations desk.
           </motion.p>
 
           {/* Search Bar */}

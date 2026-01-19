@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import Image from 'next/image';
 import { useState } from 'react';
 
 export default function Testimonials() {
@@ -8,27 +9,27 @@ export default function Testimonials() {
 
   const testimonials = [
     {
-      name: 'Rajesh Kumar',
-      role: 'Full Time Trader',
+      name: 'Ravikant Modi',
+      role: 'Company Chief',
       rating: 5,
-      text: 'DigiCore transformed my trading career. The strategies taught here are practical and profitable. I went from a complete beginner to consistently profitable in just 6 months.',
-      avatar: '👨‍💼',
+      text: 'Our mandate is simple: every plan is executed exactly as designed. Exactions & Trade Operations keeps reporting crisp, risks controlled, and the desk calm even on volatile days.',
+      image: '/Ravikant.png',
       gradient: 'from-green-400 to-blue-500',
     },
     {
-      name: 'Priya Sharma',
-      role: 'Investment Analyst',
+      name: 'Rakesh Panchal',
+      role: 'Company Chief',
       rating: 5,
-      text: 'The best investment education platform out there. The technical analysis course alone is worth 10x the price. Highly recommended for serious traders.',
-      avatar: '👩‍💼',
+      text: 'Execution discipline is everything. With Exactions & Trade Operations we get precise fills, tighter slippage, and instant clarity on every order routed through the desk.',
+      image: '/Rakeshpanchal.png',
       gradient: 'from-purple-400 to-pink-500',
     },
     {
-      name: 'Ankit Patel',
-      role: 'Options Trader',
+      name: 'Client Desk Partner',
+      role: 'Institutional Liaison',
       rating: 5,
-      text: 'I have tried multiple courses, but DigiCore stands out. The instructors genuinely care about your success and the community is incredibly supportive.',
-      avatar: '👨‍💻',
+      text: 'Reporting is clean, updates are proactive, and escalations are rare because the process is designed right. It feels like an extension of our internal team.',
+      avatar: '🤝',
       gradient: 'from-yellow-400 to-orange-500',
     },
   ];
@@ -65,7 +66,7 @@ export default function Testimonials() {
             transition={{ duration: 0.6, type: 'spring' }}
             className="text-5xl md:text-6xl font-bold text-green-400 mb-4"
           >
-            What Our Students Say
+            What Our Chiefs Say
           </motion.h2>
           <motion.p
             initial={{ opacity: 0 }}
@@ -74,7 +75,7 @@ export default function Testimonials() {
             transition={{ delay: 0.2 }}
             className="text-xl text-gray-400"
           >
-            Real results from real traders
+            Insights from our leadership team
           </motion.p>
         </motion.div>
 
@@ -110,14 +111,26 @@ export default function Testimonials() {
               />
 
               <div className="relative z-10">
-                {/* Avatar */}
+                {/* Avatar / Chief Photos */}
                 <div className="flex items-center gap-4 mb-4">
                   <motion.div
-                    whileHover={{ scale: 1.2, rotate: [0, 10, -10, 0] }}
+                    whileHover={{ scale: 1.08, rotate: [0, 6, -6, 0] }}
                     transition={{ duration: 0.5 }}
-                    className={`w-20 h-20 bg-gradient-to-br ${testimonial.gradient} rounded-full flex items-center justify-center text-4xl shadow-lg`}
+                    className={`w-20 h-20 rounded-full p-0.5 bg-gradient-to-br ${testimonial.gradient} shadow-lg flex items-center justify-center`}
                   >
-                    {testimonial.avatar}
+                    {testimonial.image ? (
+                      <Image
+                        src={testimonial.image}
+                        alt={testimonial.name}
+                        width={80}
+                        height={80}
+                        className="w-full h-full rounded-full object-cover"
+                      />
+                    ) : (
+                      <span className="text-4xl flex items-center justify-center w-full h-full rounded-full bg-gray-900/80">
+                        {testimonial.avatar}
+                      </span>
+                    )}
                   </motion.div>
 
                   <div>
@@ -139,17 +152,13 @@ export default function Testimonials() {
                       whileInView={{ opacity: 1, scale: 1 }}
                       viewport={{ once: true }}
                       animate={{
-                        scale:
-                          hoveredIndex === index ? [1, 1.3, 1] : 1,
-                        rotate:
-                          hoveredIndex === index
-                            ? [0, 15, -15, 0]
-                            : 0,
+                        scale: hoveredIndex === index ? [1, 1.12, 1] : 1,
+                        rotate: hoveredIndex === index ? [0, 10, 0] : 0,
                       }}
                       transition={{
                         delay: index * 0.2 + 0.4 + i * 0.1,
-                        duration: 0.5,
-                        type: 'spring',
+                        duration: 0.4,
+                        ease: 'easeInOut',
                       }}
                       className="text-green-400 text-xl"
                     >

@@ -33,42 +33,45 @@ export default function Header({ activePage = 'Home' }: HeaderProps) {
     >
       <nav className="container mx-auto px-4 py-4 flex items-center justify-between">
         <Link href="/">
-          <motion.div
-            whileHover={{ scale: 1.05, rotate: [0, -5, 5, 0] }}
-            whileTap={{ scale: 0.95 }}
-            className="flex items-center gap-3 cursor-pointer group"
-          >
-          <motion.div
-            animate={{ 
-              boxShadow: [
-                '0 0 0px rgba(74, 222, 128, 0)',
-                '0 0 20px rgba(74, 222, 128, 0.5)',
-                '0 0 0px rgba(74, 222, 128, 0)'
-              ]
-            }}
-            transition={{ duration: 2, repeat: Infinity }}
-            className="w-12 h-12 bg-gradient-to-br from-green-400 via-green-500 to-green-600 rounded-lg flex items-center justify-center relative overflow-hidden"
-          >
             <motion.div
-              animate={{ rotate: 360 }}
-              transition={{ duration: 3, repeat: Infinity, ease: 'linear' }}
-              className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent"
-            />
-            <span className="text-white font-bold text-xl relative z-10">DC</span>
-          </motion.div>
-          <div className="flex flex-col">
-            <motion.span
-              animate={{ opacity: [0.5, 1, 0.5] }}
-              transition={{ duration: 2, repeat: Infinity }}
-              className="text-xs text-gray-400"
+              whileHover={{ scale: 1.05, rotate: [0, -5, 5, 0] }}
+              whileTap={{ scale: 0.95 }}
+              className="flex items-center gap-3 cursor-pointer group"
             >
-              DIGI CORE
-            </motion.span>
-            <span className="text-green-400 font-bold text-xl group-hover:text-green-300 transition-colors">
-              DigiCore
-            </span>
-          </div>
-        </motion.div>
+              <motion.div
+                animate={{ 
+                  boxShadow: [
+                    '0 0 0px rgba(74, 222, 128, 0)',
+                    '0 0 22px rgba(74, 222, 128, 0.55)',
+                    '0 0 0px rgba(74, 222, 128, 0)'
+                  ]
+                }}
+                transition={{ duration: 2.2, repeat: Infinity }}
+                className="w-12 h-12 rounded-lg bg-gradient-to-br from-emerald-300 via-emerald-500 to-emerald-700 flex items-center justify-center relative overflow-hidden"
+              >
+                <motion.div
+                  animate={{ rotate: 360 }}
+                  transition={{ duration: 4, repeat: Infinity, ease: 'linear' }}
+                  className="absolute inset-0 bg-gradient-to-r from-transparent via-white/15 to-transparent"
+                />
+                <div className="absolute inset-[18%] rounded-[6px] bg-black/25 blur-[2px]" />
+                <span className="text-white font-extrabold text-lg tracking-tight relative z-10">
+                  E&T
+                </span>
+              </motion.div>
+              <div className="flex flex-col">
+                <motion.span
+                  animate={{ opacity: [0.5, 1, 0.5] }}
+                  transition={{ duration: 2, repeat: Infinity }}
+                  className="text-xs text-gray-400"
+                >
+                  EXACTIONS &amp; TRADE OPS
+                </motion.span>
+                <span className="text-green-400 font-bold text-xl group-hover:text-green-300 transition-colors text-left leading-tight">
+                  Exactions &amp; Trade Operations
+                </span>
+              </div>
+            </motion.div>
         </Link>
 
         <div className="hidden md:flex items-center gap-8">

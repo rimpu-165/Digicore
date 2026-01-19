@@ -1,31 +1,35 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import Image from 'next/image';
 
 export default function InstructorsSection() {
   const instructors = [
     {
-      name: 'Kamal Hooda',
-      title: 'Chief Trading Strategist',
-      description: 'Leads quantitative research and strategy development with a focus on mathematically-driven, probability-based trading systems. His work centers on market structure analysis, advanced technical frameworks, and risk-controlled innovation across Indian and global markets.',
-      expertise: 'Quantitative Trading, Market Structure & Risk Controlled Innovation',
-      avatar: '👨‍💼',
+      name: 'Ravikant Modi',
+      title: 'Company Chief',
+      description:
+        'Sets the mandate for disciplined execution and transparent reporting. Keeps strategy aligned with risk controls so every plan is executed exactly as designed.',
+      expertise: 'Leadership · Strategy Oversight · Risk Governance',
+      image: '/Ravikant.png',
       gradient: 'from-green-400 to-blue-500',
     },
     {
-      name: 'Rakesh',
-      title: 'Execution & Trade Operations',
-      description: 'Responsible for trade execution, operational discipline, and proven adherence across defined strategies. Ensures all trades are executed precisely as designed, with strict alignment to risk controls and execution rules.',
-      expertise: 'Execution Discipline & Operational Accuracy',
-      avatar: '👨‍💻',
+      name: 'Rakesh Panchal',
+      title: 'Company Chief',
+      description:
+        'Drives trade operations and precision execution. Focuses on tight slippage, clean routing, and instant clarity on every order through the desk.',
+      expertise: 'Execution Discipline · Operational Accuracy',
+      image: '/Rakeshpanchal.png',
       gradient: 'from-purple-400 to-pink-500',
     },
     {
-      name: 'Dharmveer Singh',
-      title: 'Capital Management & Opportunity Mentoring',
-      description: 'Manages deployed capital and continuously monitors emerging opportunities. Acts as a mentor to guide individuals in responsible capital and opportunity utilization, translating complex theories into strategic actions and maximizing returns via pre-approved frameworks.',
-      expertise: 'Capital Protection & Opportunity Control',
-      avatar: '👨‍🎓',
+      name: 'Evercrest Commercial Brokers',
+      title: 'Institutional Liaison',
+      description:
+        'Partners with Exactions & Trade Operations for client desks. Ensures proactive updates, clean reporting, and smooth escalations as an extension of your internal team.',
+      expertise: 'Client Desk Coverage · Reporting · Escalation Control',
+      avatar: '🤝',
       gradient: 'from-yellow-400 to-orange-500',
     },
   ];
@@ -47,7 +51,7 @@ export default function InstructorsSection() {
             transition={{ duration: 0.6, type: 'spring' }}
             className="text-5xl md:text-6xl font-bold text-green-400 mb-4"
           >
-            Meet Our Expert Instructors
+            Meet Our Leadership Team
           </motion.h2>
           <motion.p
             initial={{ opacity: 0 }}
@@ -56,7 +60,7 @@ export default function InstructorsSection() {
             transition={{ delay: 0.2 }}
             className="text-xl text-gray-400"
           >
-            Learn from industry veterans with decades of combined market experience
+            Execution, trade operations, and client partnership led by our chiefs
           </motion.p>
         </motion.div>
 
@@ -104,7 +108,7 @@ export default function InstructorsSection() {
                       rotate: [0, 10, -10, 0]
                     }}
                     transition={{ duration: 0.5 }}
-                    className={`w-20 h-20 bg-gradient-to-br ${instructor.gradient} rounded-full flex items-center justify-center text-4xl relative overflow-hidden shadow-lg flex-shrink-0`}
+                    className={`w-20 h-20 bg-gradient-to-br ${instructor.gradient} rounded-full flex items-center justify-center text-4xl relative overflow-hidden shadow-lg flex-shrink-0 p-0.5`}
                   >
                     <motion.div
                       animate={{ 
@@ -118,7 +122,17 @@ export default function InstructorsSection() {
                       }}
                       className="absolute inset-0 bg-white/20 rounded-full"
                     />
-                    <span className="relative z-10">{instructor.avatar}</span>
+                    {instructor.image ? (
+                      <Image
+                        src={instructor.image}
+                        alt={instructor.name}
+                        width={76}
+                        height={76}
+                        className="relative z-10 w-full h-full rounded-full object-cover"
+                      />
+                    ) : (
+                      <span className="relative z-10">{instructor.avatar}</span>
+                    )}
                   </motion.div>
                   <div className="flex-1">
                     <motion.h3

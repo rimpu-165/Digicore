@@ -7,22 +7,22 @@ export default function ContactCards() {
     {
       icon: '📧',
       title: 'Email Us',
-      detail: 'exampl@gmail.com',
+      detail: 'Evercrestcommercialbrokers@gmail.com',
       note: 'We reply within 24 hours',
       gradient: 'from-green-400 to-emerald-500',
     },
     {
       icon: '📞',
       title: 'Call Us',
-      detail: '+91 99999999',
+      detail: '+91 77778 00486',
       note: 'Mon - Sat, 10 AM - 6 PM IST',
       gradient: 'from-blue-400 to-cyan-500',
     },
     {
       icon: '📍',
       title: 'Visit Us',
-      detail: 'address.',
-      note: 'address',
+      detail: 'Exactions & Trade Operations',
+      note: 'Telegram: @EvercrestCommercialbrokers',
       gradient: 'from-purple-400 to-pink-500',
     },
   ];

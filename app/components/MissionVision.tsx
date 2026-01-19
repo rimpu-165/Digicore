@@ -68,7 +68,7 @@ export default function MissionVision() {
                 transition={{ delay: 0.2 }}
                 className="text-gray-300 text-lg leading-relaxed group-hover:text-gray-200 transition-colors"
               >
-                At DigiCore, our mission is to democratize financial education and empower individuals worldwide to master intelligent trading. We combine cutting-edge technology, psychological discipline, and proven strategies to deliver the most advanced trading education available.
+                At Exactions &amp; Trade Operations, our mission is to keep every trade disciplined and transparent. We pair clear playbooks with experienced chiefs so teams execute with confidence and protect capital.
               </motion.p>
             </div>
           </motion.div>
