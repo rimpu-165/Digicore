@@ -13,7 +13,7 @@ export default function FAQAccordion() {
 
   const faqs: FAQItem[] = [
     {
-      question: 'What makes Exactions & Trade Operations different?',
+      question: 'What makes Evercrest Commercial Brokers different?',
       answer: 'We are an execution-first desk focused on disciplined trade operations. Every checklist, report, and route is optimized for clarity, control, and speed so strategies are followed exactly.',
     },
     {

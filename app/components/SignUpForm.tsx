@@ -86,7 +86,7 @@ export default function SignUpForm() {
                 transition={{ delay: 0.4 }}
                 className="text-4xl font-bold text-green-400 mb-2"
               >
-                Join Exactions &amp; Trade Operations
+                Join Evercrest Commercial Brokers
               </motion.h1>
               <motion.p
                 initial={{ opacity: 0 }}

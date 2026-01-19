@@ -56,7 +56,7 @@ export default function CTA() {
             transition={{ duration: 0.6, type: 'spring' }}
             className="text-4xl md:text-5xl font-bold text-white mb-4"
           >
-            Ready to Strengthen Your Trade Operations?
+            Ready to grow with Evercrest Commercial Brokers?
           </motion.h2>
           <motion.p
             initial={{ opacity: 0 }}
@@ -65,7 +65,7 @@ export default function CTA() {
             transition={{ delay: 0.2 }}
             className="text-xl text-gray-300 mb-8 max-w-2xl mx-auto"
           >
-            Join teams that rely on Exactions &amp; Trade Operations for disciplined execution, transparent reporting, and reliable support.
+            Join teams that rely on Evercrest Commercial Brokers for disciplined execution, transparent reporting, and reliable support.
           </motion.p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <motion.button

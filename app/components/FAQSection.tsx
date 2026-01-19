@@ -15,8 +15,8 @@ export default function FAQSection() {
   const faqs: FAQItem[] = [
     {
       category: 'General',
-      question: 'What is Exactions & Trade Operations and what do you offer?',
-      answer: 'Exactions & Trade Operations is a disciplined trade execution and operations desk led by Ravikant Modi and Rakesh Panchal. We focus on precise execution, transparent reporting, and strategy-aligned support so every trade follows the rulebook.',
+      question: 'What is Evercrest Commercial Brokers and what do you offer?',
+      answer: 'Evercrest Commercial Brokers is a disciplined trading and execution-focused desk led by Ravikant Modi and Rakesh Panchal. We focus on precise execution, transparent reporting, and strategy-aligned support so every trade follows the rulebook.',
     },
     {
       category: 'Courses',

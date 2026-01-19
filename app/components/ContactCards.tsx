@@ -21,7 +21,7 @@ export default function ContactCards() {
     {
       icon: '📍',
       title: 'Visit Us',
-      detail: 'Exactions & Trade Operations',
+      detail: 'Evercrest Commercial Brokers',
       note: 'Telegram: @EvercrestCommercialbrokers',
       gradient: 'from-purple-400 to-pink-500',
     },

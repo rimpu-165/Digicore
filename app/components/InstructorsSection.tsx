@@ -27,7 +27,7 @@ export default function InstructorsSection() {
       name: 'Evercrest Commercial Brokers',
       title: 'Institutional Liaison',
       description:
-        'Partners with Exactions & Trade Operations for client desks. Ensures proactive updates, clean reporting, and smooth escalations as an extension of your internal team.',
+        'Provides institutional client desk support. Ensures proactive updates, clean reporting, and smooth escalations as an extension of your internal team.',
       expertise: 'Client Desk Coverage · Reporting · Escalation Control',
       avatar: '🤝',
       gradient: 'from-yellow-400 to-orange-500',

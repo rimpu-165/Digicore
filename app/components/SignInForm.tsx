@@ -88,7 +88,7 @@ export default function SignInForm() {
                 transition={{ delay: 0.5 }}
                 className="text-gray-300 mb-8"
               >
-                Sign in to your Exactions &amp; Trade Operations account
+                Sign in to your Evercrest Commercial Brokers account
               </motion.p>
 
               <form onSubmit={handleSubmit} className="space-y-6">

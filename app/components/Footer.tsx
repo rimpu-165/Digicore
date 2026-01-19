@@ -68,20 +68,20 @@ export default function Footer() {
                     className="absolute inset-0 bg-gradient-to-r from-transparent via-white/15 to-transparent"
                   />
                   <div className="absolute inset-[18%] rounded-[6px] bg-black/25 blur-[2px]" />
-                  <span className="text-white font-extrabold text-lg tracking-tight relative z-10">E&T</span>
+                  <span className="text-white font-extrabold text-lg tracking-tight relative z-10">ECB</span>
                 </motion.div>
                 <div className="flex flex-col">
                   <span className="text-xs text-gray-400 tracking-wide">
-                    EXACTIONS &amp; TRADE OPERATIONS
+                    EVERCREST COMMERCIAL
                   </span>
                   <span className="text-green-400 font-bold text-xl leading-tight">
-                    Exactions &amp; Trade Operations
+                    Evercrest Commercial Brokers
                   </span>
                 </div>
               </motion.div>
             </Link>
             <p className="text-gray-400 mb-4 text-sm leading-relaxed">
-              Exactions &amp; Trade Operations partners with Evercrest Commercial Brokers to deliver precise execution, disciplined trade operations, and clear reporting for long-term growth.
+              Evercrest Commercial Brokers delivers precise execution, disciplined trade operations, and clear reporting for long-term growth.
             </p>
             <div className="flex gap-4">
               {socialIcons.map((social, index) => (
@@ -213,7 +213,7 @@ export default function Footer() {
                 whileHover={{ x: 5, color: '#4ade80' }}
                 className="transition-colors cursor-pointer"
               >
-                Exactions &amp; Trade Operations
+                Evercrest Commercial Brokers
               </motion.p>
               <motion.p
                 whileHover={{ x: 5, color: '#4ade80' }}
@@ -299,7 +299,7 @@ export default function Footer() {
               Important Disclaimer
             </motion.h4>
             <p className="text-gray-400 text-sm leading-relaxed">
-              Results are based on individual effort, practice, and market conditions. Exactions &amp; Trade Operations and Evercrest Commercial Brokers provide educational and operational support only and do not provide financial or investment advice.
+              Results are based on individual effort, practice, and market conditions. Evercrest Commercial Brokers provides educational and operational support only and does not provide financial or investment advice.
             </p>
           </div>
         </motion.div>
@@ -316,7 +316,7 @@ export default function Footer() {
             whileHover={{ scale: 1.05, color: '#4ade80' }}
             className="transition-colors"
           >
-            © 2026 Exactions &amp; Trade Operations. All rights reserved.
+            © 2026 Evercrest Commercial Brokers. All rights reserved.
           </motion.p>
           <div className="flex gap-6 mt-4 md:mt-0">
             {['Privacy Policy', 'Terms of Service', 'Refund Policy'].map((item, index) => (

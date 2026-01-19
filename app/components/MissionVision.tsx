@@ -68,7 +68,7 @@ export default function MissionVision() {
                 transition={{ delay: 0.2 }}
                 className="text-gray-300 text-lg leading-relaxed group-hover:text-gray-200 transition-colors"
               >
-                At Exactions &amp; Trade Operations, our mission is to keep every trade disciplined and transparent. We pair clear playbooks with experienced chiefs so teams execute with confidence and protect capital.
+                At Evercrest Commercial Brokers, our mission is to keep every trade disciplined and transparent. We pair clear playbooks with experienced chiefs so teams execute with confidence and protect capital.
               </motion.p>
             </div>
           </motion.div>

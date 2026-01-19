@@ -56,7 +56,7 @@ export default function Header({ activePage = 'Home' }: HeaderProps) {
                 />
                 <div className="absolute inset-[18%] rounded-[6px] bg-black/25 blur-[2px]" />
                 <span className="text-white font-extrabold text-lg tracking-tight relative z-10">
-                  E&T
+                  ECB
                 </span>
               </motion.div>
               <div className="flex flex-col">
@@ -65,10 +65,10 @@ export default function Header({ activePage = 'Home' }: HeaderProps) {
                   transition={{ duration: 2, repeat: Infinity }}
                   className="text-xs text-gray-400"
                 >
-                  EXACTIONS &amp; TRADE OPS
+                  EVERCREST COMMERCIAL
                 </motion.span>
                 <span className="text-green-400 font-bold text-xl group-hover:text-green-300 transition-colors text-left leading-tight">
-                  Exactions &amp; Trade Operations
+                  Evercrest Commercial Brokers
                 </span>
               </div>
             </motion.div>

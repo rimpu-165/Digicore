@@ -9,7 +9,7 @@ export default function PopularCourses() {
 
   const courses = [
     {
-      title: 'Exactions Ops Desk Suite',
+      title: 'ECB Ops Desk Suite',
       discount: '37% OFF',
       level: 'Intermediate to Advanced',
       rating: 4.8,

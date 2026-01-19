@@ -19,7 +19,7 @@ export default function ContactInfoCards() {
     {
       icon: '📍',
       title: 'Visit Us',
-      company: 'Exactions & Trade Operations',
+      company: 'Evercrest Commercial Brokers',
       info: 'Dubai, UAE | Telegram: @EvercrestCommercialbrokers',
     },
   ];

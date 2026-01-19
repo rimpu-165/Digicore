@@ -193,7 +193,7 @@ export default function Hero() {
                 textShadow: '0 0 30px rgba(74, 222, 128, 0.8)'
               }}
             >
-              Exactions &amp; Trade Operations
+              Evercrest Commercial Brokers
             </motion.span>
             <br />
             <motion.span
