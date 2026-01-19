@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "DigiCore Wealth Builders - Master the Stock Market",
+  title: "Exactions & Trade Operations - Master the Stock Market",
   description: "Transform your trading journey with proven strategies, expert mentorship, and a comprehensive curriculum designed for success.",
 };
 
