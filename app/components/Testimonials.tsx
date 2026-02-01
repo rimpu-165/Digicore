@@ -14,7 +14,7 @@ export default function Testimonials() {
       rating: 5,
       text: 'Our mandate is simple: every plan is executed exactly as designed. Evercrest Commercial Brokers keeps reporting crisp, risks controlled, and the desk calm even on volatile days.',
       image: '/Ravikant.png',
-      gradient: 'from-green-400 to-blue-500',
+      gradient: 'from-blue-400 to-purple-500',
     },
     {
       name: 'Rakesh Panchal',
@@ -41,12 +41,12 @@ export default function Testimonials() {
         <motion.div
           animate={{ scale: [1, 1.2, 1], rotate: [0, 90, 0] }}
           transition={{ duration: 10, repeat: Infinity }}
-          className="absolute top-20 left-20 w-32 h-32 border-2 border-green-500 rounded-full"
+          className="absolute top-20 left-20 w-32 h-32 border-2 border-blue-500 rounded-full"
         />
         <motion.div
           animate={{ scale: [1.2, 1, 1.2], rotate: [0, -90, 0] }}
           transition={{ duration: 12, repeat: Infinity }}
-          className="absolute bottom-20 right-20 w-40 h-40 border-2 border-green-500 rounded-full"
+          className="absolute bottom-20 right-20 w-40 h-40 border-2 border-blue-500 rounded-full"
         />
       </div>
 
@@ -64,7 +64,7 @@ export default function Testimonials() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, type: 'spring' }}
-            className="text-5xl md:text-6xl font-bold text-green-400 mb-4"
+            className="text-5xl md:text-6xl font-bold text-blue-400 mb-4"
           >
             What Our Chiefs Say
           </motion.h2>
@@ -101,11 +101,11 @@ export default function Testimonials() {
               }}
               onHoverStart={() => setHoveredIndex(index)}
               onHoverEnd={() => setHoveredIndex(null)}
-              className="bg-gray-800/50 border border-green-500/30 rounded-2xl p-6 hover:border-green-500 transition-all relative overflow-hidden group"
+              className="bg-gray-800/50 border border-blue-500/30 rounded-2xl p-6 hover:border-blue-500 transition-all relative overflow-hidden group"
             >
               {/* Glow */}
               <motion.div
-                className="absolute inset-0 bg-green-500/0 group-hover:bg-green-500/20 blur-xl transition-all duration-500"
+                className="absolute inset-0 bg-blue-500/0 group-hover:bg-blue-500/20 blur-xl transition-all duration-500"
                 initial={{ scale: 0.8 }}
                 animate={{ scale: hoveredIndex === index ? 1.2 : 0.8 }}
               />
@@ -160,7 +160,7 @@ export default function Testimonials() {
                         duration: 0.4,
                         ease: 'easeInOut',
                       }}
-                      className="text-green-400 text-xl"
+                      className="text-blue-400 text-xl"
                     >
                       ★
                     </motion.span>
@@ -184,7 +184,7 @@ export default function Testimonials() {
               <motion.div
                 initial={{ opacity: 0, scale: 0 }}
                 whileHover={{ opacity: 1, scale: 1 }}
-                className="absolute top-4 right-4 text-6xl text-green-500/20 font-serif"
+                className="absolute top-4 right-4 text-6xl text-blue-500/20 font-serif"
               >
                 &quot;
               </motion.div>

@@ -25,7 +25,7 @@ export default function CredentialsSection() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, type: 'spring' }}
-            className="text-5xl md:text-6xl font-bold text-green-400 mb-4"
+            className="text-5xl md:text-6xl font-bold text-blue-400 mb-4"
           >
             Credentials & Recognition
           </motion.h2>
@@ -45,11 +45,11 @@ export default function CredentialsSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-50px' }}
           transition={{ duration: 0.6 }}
-          className="bg-gray-800/50 border border-green-500/30 rounded-2xl p-8 hover:border-green-500 transition-all group relative overflow-hidden max-w-5xl mx-auto"
+          className="bg-gray-800/50 border border-blue-500/30 rounded-2xl p-8 hover:border-blue-500 transition-all group relative overflow-hidden max-w-5xl mx-auto"
         >
           {/* Glow effect */}
           <motion.div
-            className="absolute inset-0 bg-green-500/0 group-hover:bg-green-500/10 blur-xl transition-all duration-500"
+            className="absolute inset-0 bg-blue-500/0 group-hover:bg-blue-500/10 blur-xl transition-all duration-500"
             initial={{ scale: 0.8 }}
             whileHover={{ scale: 1.2 }}
           />
@@ -64,7 +64,7 @@ export default function CredentialsSection() {
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.1 }}
                   whileHover={{ x: 5, scale: 1.02 }}
-                  className="flex items-center gap-3 text-green-400 group/item"
+                  className="flex items-center gap-3 text-blue-400 group/item"
                 >
                   <motion.div
                     animate={{ 
@@ -76,11 +76,11 @@ export default function CredentialsSection() {
                       repeat: Infinity,
                       delay: index * 0.2
                     }}
-                    className="w-8 h-8 bg-green-500/20 rounded-full flex items-center justify-center flex-shrink-0 group-hover/item:bg-green-500/40 transition-colors"
+                    className="w-8 h-8 bg-blue-500/20 rounded-full flex items-center justify-center flex-shrink-0 group-hover/item:bg-blue-500/40 transition-colors"
                   >
-                    <span className="text-green-400 text-lg">✓</span>
+                    <span className="text-blue-400 text-lg">✓</span>
                   </motion.div>
-                  <span className="text-white group-hover/item:text-green-300 transition-colors">
+                  <span className="text-white group-hover/item:text-blue-300 transition-colors">
                     {credential}
                   </span>
                 </motion.div>
@@ -93,7 +93,7 @@ export default function CredentialsSection() {
               whileInView={{ scaleX: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.4 }}
-              className="border-t border-green-500/30 my-8"
+              className="border-t border-blue-500/30 my-8"
             />
 
             {/* Global Recognition */}
@@ -118,8 +118,8 @@ export default function CredentialsSection() {
                 🌍
               </motion.div>
               <motion.h3
-                whileHover={{ scale: 1.05, color: '#4ade80' }}
-                className="text-3xl font-bold text-green-400 mb-4 transition-colors"
+                whileHover={{ scale: 1.05, color: '#3b82f6' }}
+                className="text-3xl font-bold text-blue-400 mb-4 transition-colors"
               >
                 Global Recognition
               </motion.h3>

@@ -28,7 +28,7 @@ export default function Footer() {
               repeat: Infinity,
               delay: i * 0.2,
             }}
-            className="absolute w-1 h-1 bg-green-400 rounded-full"
+            className="absolute w-1 h-1 bg-blue-400 rounded-full"
             style={{
               left: `${(i * 5) % 100}%`,
               top: `${(i * 7) % 100}%`,
@@ -38,7 +38,7 @@ export default function Footer() {
       </div>
 
       <div className="container mx-auto px-4 relative z-10">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 mb-8">
           {/* Logo and Description */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -52,15 +52,15 @@ export default function Footer() {
                 className="flex items-center gap-3 mb-4 cursor-pointer"
               >
                 <motion.div
-                  animate={{ 
+                  animate={{
                     boxShadow: [
-                      '0 0 0px rgba(74, 222, 128, 0)',
-                      '0 0 16px rgba(74, 222, 128, 0.55)',
-                      '0 0 0px rgba(74, 222, 128, 0)'
+                      '0 0 0px rgba(59, 130, 246, 0)',
+                      '0 0 16px rgba(59, 130, 246, 0.55)',
+                      '0 0 0px rgba(59, 130, 246, 0)'
                     ]
                   }}
                   transition={{ duration: 2.2, repeat: Infinity }}
-                  className="w-12 h-12 bg-gradient-to-br from-emerald-300 via-emerald-500 to-emerald-700 rounded-lg flex items-center justify-center relative overflow-hidden"
+                  className="w-12 h-12 bg-gradient-to-br from-blue-300 via-blue-500 to-purple-700 rounded-lg flex items-center justify-center relative overflow-hidden"
                 >
                   <motion.div
                     animate={{ rotate: 360 }}
@@ -74,7 +74,7 @@ export default function Footer() {
                   <span className="text-xs text-gray-400 tracking-wide">
                     EVERCREST COMMERCIAL
                   </span>
-                  <span className="text-green-400 font-bold text-xl leading-tight">
+                  <span className="text-blue-400 font-bold text-base sm:text-lg md:text-xl leading-tight">
                     Evercrest Commercial Brokers
                   </span>
                 </div>
@@ -92,8 +92,8 @@ export default function Footer() {
                   whileInView={{ opacity: 1, scale: 1 }}
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.1 }}
-                  whileHover={{ 
-                    scale: 1.3, 
+                  whileHover={{
+                    scale: 1.3,
                     y: -5,
                     rotate: [0, -10, 10, 0]
                   }}
@@ -115,7 +115,7 @@ export default function Footer() {
             transition={{ duration: 0.5, delay: 0.1 }}
           >
             <motion.h3
-              whileHover={{ x: 5, color: '#4ade80' }}
+              whileHover={{ x: 5, color: '#3b82f6' }}
               className="text-white font-bold text-lg mb-4 transition-colors"
             >
               Quick Links
@@ -133,12 +133,12 @@ export default function Footer() {
                   >
                     <Link href={href}>
                       <motion.div
-                        whileHover={{ 
-                          x: 5, 
-                          color: '#4ade80',
-                          textShadow: '0 0 10px rgba(74, 222, 128, 0.5)'
+                        whileHover={{
+                          x: 5,
+                          color: '#3b82f6',
+                          textShadow: '0 0 10px rgba(59, 130, 246, 0.5)'
                         }}
-                        className="text-gray-400 hover:text-green-400 transition-colors inline-block cursor-pointer"
+                        className="text-gray-400 hover:text-blue-400 transition-colors inline-block cursor-pointer"
                       >
                         {link}
                       </motion.div>
@@ -157,7 +157,7 @@ export default function Footer() {
             transition={{ duration: 0.5, delay: 0.2 }}
           >
             <motion.h3
-              whileHover={{ x: 5, color: '#4ade80' }}
+              whileHover={{ x: 5, color: '#3b82f6' }}
               className="text-white font-bold text-lg mb-4 transition-colors"
             >
               Courses
@@ -179,12 +179,12 @@ export default function Footer() {
                   >
                     <Link href={href}>
                       <motion.div
-                        whileHover={{ 
-                          x: 5, 
-                          color: '#4ade80',
-                          textShadow: '0 0 10px rgba(74, 222, 128, 0.5)'
+                        whileHover={{
+                          x: 5,
+                          color: '#3b82f6',
+                          textShadow: '0 0 10px rgba(59, 130, 246, 0.5)'
                         }}
-                        className="text-gray-400 hover:text-green-400 transition-colors inline-block cursor-pointer"
+                        className="text-gray-400 hover:text-blue-400 transition-colors inline-block cursor-pointer"
                       >
                         {link}
                       </motion.div>
@@ -203,33 +203,33 @@ export default function Footer() {
             transition={{ duration: 0.5, delay: 0.3 }}
           >
             <motion.h3
-              whileHover={{ x: 5, color: '#4ade80' }}
+              whileHover={{ x: 5, color: '#3b82f6' }}
               className="text-white font-bold text-lg mb-4 transition-colors"
             >
               Contact Info
             </motion.h3>
             <div className="space-y-2 text-gray-400 text-sm">
               <motion.p
-                whileHover={{ x: 5, color: '#4ade80' }}
+                whileHover={{ x: 5, color: '#3b82f6' }}
                 className="transition-colors cursor-pointer"
               >
                 Evercrest Commercial Brokers
               </motion.p>
               <motion.p
-                whileHover={{ x: 5, color: '#4ade80' }}
+                whileHover={{ x: 5, color: '#3b82f6' }}
                 className="transition-colors cursor-pointer"
               >
                 Company Chiefs: Ravikant Modi &amp; Rakesh Panchal
               </motion.p>
               <motion.p
-                whileHover={{ x: 5, color: '#4ade80' }}
+                whileHover={{ x: 5, color: '#3b82f6' }}
                 className="transition-colors cursor-pointer"
               >
                 Location: Dubai, UAE
               </motion.p>
               <motion.a
                 href="tel:+917777800486"
-                whileHover={{ x: 5, color: '#4ade80' }}
+                whileHover={{ x: 5, color: '#3b82f6' }}
                 className="transition-colors cursor-pointer flex items-center gap-2"
               >
                 <span>📞</span>
@@ -237,7 +237,7 @@ export default function Footer() {
               </motion.a>
               <motion.a
                 href="mailto:Evercrestcommercialbrokers@gmail.com"
-                whileHover={{ x: 5, color: '#4ade80' }}
+                whileHover={{ x: 5, color: '#3b82f6' }}
                 className="transition-colors cursor-pointer hover:underline flex items-center gap-2"
               >
                 <span>✉️</span>
@@ -247,7 +247,7 @@ export default function Footer() {
                 href="https://instagram.com/evercrestcommercial"
                 target="_blank"
                 rel="noreferrer"
-                whileHover={{ x: 5, color: '#4ade80' }}
+                whileHover={{ x: 5, color: '#3b82f6' }}
                 className="transition-colors cursor-pointer flex items-center gap-2"
               >
                 <span>📸</span>
@@ -257,7 +257,7 @@ export default function Footer() {
                 href="https://t.me/Evercrestfz"
                 target="_blank"
                 rel="noreferrer"
-                whileHover={{ x: 5, color: '#4ade80' }}
+                whileHover={{ x: 5, color: '#3b82f6' }}
                 className="transition-colors cursor-pointer flex items-center gap-2"
               >
                 <span>📨</span>
@@ -267,7 +267,7 @@ export default function Footer() {
                 href="https://youtube.com/results?search_query=Evercrest+Commercial+Brokers"
                 target="_blank"
                 rel="noreferrer"
-                whileHover={{ x: 5, color: '#4ade80' }}
+                whileHover={{ x: 5, color: '#3b82f6' }}
                 className="transition-colors cursor-pointer flex items-center gap-2"
               >
                 <span>▶️</span>
@@ -284,17 +284,17 @@ export default function Footer() {
           viewport={{ once: true, margin: '-50px' }}
           transition={{ duration: 0.5 }}
           whileHover={{ scale: 1.02 }}
-          className="border-2 border-green-500/50 rounded-xl p-6 mb-8 bg-gray-900/50 backdrop-blur-sm relative overflow-hidden group"
+          className="border-2 border-blue-500/50 rounded-xl p-6 mb-8 bg-gray-900/50 backdrop-blur-sm relative overflow-hidden group"
         >
           <motion.div
-            className="absolute inset-0 bg-green-500/0 group-hover:bg-green-500/10 transition-all duration-500"
+            className="absolute inset-0 bg-blue-500/0 group-hover:bg-blue-500/10 transition-all duration-500"
             initial={{ scale: 0 }}
             whileHover={{ scale: 1 }}
           />
           <div className="relative z-10">
             <motion.h4
               whileHover={{ scale: 1.05 }}
-              className="text-green-400 font-bold mb-2 text-lg"
+              className="text-blue-400 font-bold mb-2 text-lg"
             >
               Important Disclaimer
             </motion.h4>
@@ -313,7 +313,7 @@ export default function Footer() {
           className="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-400"
         >
           <motion.p
-            whileHover={{ scale: 1.05, color: '#4ade80' }}
+            whileHover={{ scale: 1.05, color: '#3b82f6' }}
             className="transition-colors"
           >
             © 2026 Evercrest Commercial Brokers. All rights reserved.
@@ -327,12 +327,12 @@ export default function Footer() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
-                whileHover={{ 
+                whileHover={{
                   scale: 1.1,
-                  color: '#4ade80',
+                  color: '#3b82f6',
                   y: -2
                 }}
-                className="hover:text-green-400 transition-colors"
+                className="hover:text-blue-400 transition-colors"
               >
                 {item}
               </motion.a>

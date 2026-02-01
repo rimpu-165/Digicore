@@ -45,24 +45,24 @@ export default function CourseCard({ course, index }: CourseCardProps) {
       }}
       onHoverStart={() => setHovered(true)}
       onHoverEnd={() => setHovered(false)}
-      className="bg-gray-800/50 border border-green-500/30 rounded-2xl overflow-hidden hover:border-green-500 transition-all relative group"
+      className="bg-gray-800/50 border border-blue-500/30 rounded-2xl overflow-hidden hover:border-blue-500 transition-all relative group"
     >
       {/* Glow effect */}
       <motion.div
-        className="absolute inset-0 bg-green-500/0 group-hover:bg-green-500/20 blur-2xl transition-all duration-500"
+        className="absolute inset-0 bg-blue-500/0 group-hover:bg-blue-500/20 blur-2xl transition-all duration-500"
         initial={{ scale: 0.8 }}
         animate={{ scale: hovered ? 1.2 : 0.8 }}
       />
 
       {/* Image Section */}
-      <div className={`relative h-64 bg-gradient-to-br ${course.gradient} flex items-center justify-center overflow-hidden`}>
+      <div className={`relative h-48 sm:h-56 md:h-64 bg-gradient-to-br ${course.gradient} flex items-center justify-center overflow-hidden`}>
         <motion.div
           animate={{ 
             scale: hovered ? 1.2 : 1,
             rotate: hovered ? [0, 5, -5, 0] : 0
           }}
           transition={{ duration: 0.5 }}
-          className="text-9xl relative z-10"
+          className="text-6xl sm:text-7xl md:text-8xl lg:text-9xl relative z-10"
         >
           {course.image}
         </motion.div>
@@ -76,9 +76,9 @@ export default function CourseCard({ course, index }: CourseCardProps) {
           whileHover={{ 
             scale: 1.2,
             rotate: [0, -10, 10, 0],
-            boxShadow: '0 0 25px rgba(74, 222, 128, 0.8)'
+            boxShadow: '0 0 25px rgba(59, 130, 246, 0.8)'
           }}
-          className="absolute top-4 right-4 bg-gradient-to-r from-green-500 to-green-600 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg z-20"
+          className="absolute top-3 right-3 sm:top-4 sm:right-4 bg-gradient-to-r from-blue-500 to-blue-600 text-white px-3 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm font-bold shadow-lg z-20"
         >
           {course.discount}
         </motion.div>
@@ -97,15 +97,15 @@ export default function CourseCard({ course, index }: CourseCardProps) {
       </div>
 
       {/* Content Section */}
-      <div className="p-6 relative z-10">
+      <div className="p-4 sm:p-5 md:p-6 relative z-10">
         {/* Level and Rating */}
         <div className="flex items-center justify-between mb-3">
-          <motion.span
-            whileHover={{ scale: 1.1 }}
-            className="text-green-400 text-sm font-semibold bg-green-500/10 px-3 py-1 rounded-full"
-          >
-            {course.level}
-          </motion.span>
+            <motion.span
+              whileHover={{ scale: 1.1 }}
+              className="text-blue-400 text-xs sm:text-sm font-semibold bg-blue-500/10 px-2 sm:px-3 py-1 rounded-full"
+            >
+              {course.level}
+            </motion.span>
           <motion.div
             whileHover={{ scale: 1.1 }}
             className="flex items-center gap-1"
@@ -120,32 +120,32 @@ export default function CourseCard({ course, index }: CourseCardProps) {
                 repeat: Infinity,
                 delay: index * 0.3
               }}
-              className="text-yellow-400 text-lg"
+              className="text-yellow-400 text-base sm:text-lg"
             >
               ★
             </motion.span>
-            <span className="text-white text-sm font-semibold">{course.rating}</span>
-            <span className="text-gray-400 text-sm">({course.reviews})</span>
+            <span className="text-white text-xs sm:text-sm font-semibold">{course.rating}</span>
+            <span className="text-gray-400 text-xs sm:text-sm">({course.reviews})</span>
           </motion.div>
         </div>
 
         {/* Title */}
         <motion.h3
-          whileHover={{ x: 5, color: '#4ade80' }}
-          className="text-2xl font-bold text-white mb-3 transition-colors"
+          whileHover={{ x: 5, color: '#3b82f6' }}
+          className="text-lg sm:text-xl md:text-2xl font-bold text-white mb-2 sm:mb-3 transition-colors line-clamp-2"
         >
           {course.title}
         </motion.h3>
 
         {/* Description */}
-        <p className="text-gray-400 mb-4 leading-relaxed">
+        <p className="text-gray-400 mb-3 sm:mb-4 leading-relaxed text-sm sm:text-base line-clamp-3">
           {course.description}
         </p>
 
         {/* Features List */}
-        <div className="mb-6">
-          <h4 className="text-white font-semibold mb-3 text-lg">What's included:</h4>
-          <ul className="space-y-2">
+        <div className="mb-4 sm:mb-6">
+          <h4 className="text-white font-semibold mb-2 sm:mb-3 text-base sm:text-lg">What's included:</h4>
+          <ul className="space-y-1.5 sm:space-y-2">
             {course.features.map((feature, i) => (
               <motion.li
                 key={i}
@@ -153,8 +153,8 @@ export default function CourseCard({ course, index }: CourseCardProps) {
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 + i * 0.05 }}
-                whileHover={{ x: 5, color: '#4ade80' }}
-                className="text-gray-400 text-sm flex items-center gap-2 transition-colors"
+                whileHover={{ x: 5, color: '#3b82f6' }}
+                className="text-gray-400 text-xs sm:text-sm flex items-center gap-2 transition-colors"
               >
                 <motion.span
                   animate={{ 
@@ -166,7 +166,7 @@ export default function CourseCard({ course, index }: CourseCardProps) {
                     repeat: Infinity,
                     delay: i * 0.2
                   }}
-                  className="text-green-400"
+                  className="text-blue-400"
                 >
                   ✓
                 </motion.span>
@@ -183,26 +183,26 @@ export default function CourseCard({ course, index }: CourseCardProps) {
               animate={{ 
                 scale: hovered ? [1, 1.1, 1] : 1
               }}
-              className="text-3xl font-bold text-green-400"
+              className="text-2xl sm:text-3xl font-bold text-blue-400"
             >
               ₹{course.price.toLocaleString()}
             </motion.span>
-            <span className="text-gray-500 line-through ml-3 text-lg">
+            <span className="text-gray-500 line-through ml-2 sm:ml-3 text-sm sm:text-base md:text-lg">
               ₹{course.originalPrice.toLocaleString()}
             </span>
           </div>
         </div>
 
         {/* Buttons */}
-        <div className="flex gap-3">
+        <div className="flex flex-col sm:flex-row gap-2 sm:gap-3">
           <motion.button
             whileHover={{ 
               scale: 1.05,
-              boxShadow: '0 0 25px rgba(74, 222, 128, 0.5)',
+              boxShadow: '0 0 25px rgba(59, 130, 246, 0.5)',
               y: -2
             }}
             whileTap={{ scale: 0.95 }}
-            className="flex-1 bg-green-500 hover:bg-green-600 text-white py-3 rounded-lg font-semibold transition-all relative overflow-hidden group/btn"
+            className="flex-1 bg-blue-500 hover:bg-blue-600 text-white py-2.5 sm:py-3 rounded-lg font-semibold text-sm sm:text-base transition-all relative overflow-hidden group/btn"
           >
             <motion.span
               animate={{ x: [0, 5, 0] }}
@@ -221,12 +221,12 @@ export default function CourseCard({ course, index }: CourseCardProps) {
           <motion.button
             whileHover={{ 
               scale: 1.05,
-              borderColor: '#4ade80',
-              backgroundColor: 'rgba(74, 222, 128, 0.1)',
+              borderColor: '#3b82f6',
+              backgroundColor: 'rgba(59, 130, 246, 0.1)',
               y: -2
             }}
             whileTap={{ scale: 0.95 }}
-            className="flex-1 bg-transparent border-2 border-green-500 text-green-500 hover:bg-green-500/10 py-3 rounded-lg font-semibold transition-all"
+            className="flex-1 bg-transparent border-2 border-blue-500 text-blue-500 hover:bg-blue-500/10 py-2.5 sm:py-3 rounded-lg font-semibold text-sm sm:text-base transition-all"
           >
             Learn More
           </motion.button>

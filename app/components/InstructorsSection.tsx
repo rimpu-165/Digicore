@@ -12,7 +12,7 @@ export default function InstructorsSection() {
         'Sets the mandate for disciplined execution and transparent reporting. Keeps strategy aligned with risk controls so every plan is executed exactly as designed.',
       expertise: 'Leadership · Strategy Oversight · Risk Governance',
       image: '/Ravikant.png',
-      gradient: 'from-green-400 to-blue-500',
+      gradient: 'from-blue-400 to-blue-500',
     },
     {
       name: 'Rakesh Panchal',
@@ -49,7 +49,7 @@ export default function InstructorsSection() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, type: 'spring' }}
-            className="text-5xl md:text-6xl font-bold text-green-400 mb-4"
+            className="text-5xl md:text-6xl font-bold text-blue-400 mb-4"
           >
             Meet Our Leadership Team
           </motion.h2>
@@ -83,7 +83,7 @@ export default function InstructorsSection() {
                 rotateY: 5,
                 z: 50
               }}
-              className="bg-gray-800/50 border border-green-500/30 rounded-2xl p-6 hover:border-green-500 transition-all group relative overflow-hidden"
+              className="bg-gray-800/50 border border-blue-500/30 rounded-2xl p-6 hover:border-blue-500 transition-all group relative overflow-hidden"
             >
               {/* Animated background gradient */}
               <motion.div
@@ -94,7 +94,7 @@ export default function InstructorsSection() {
 
               {/* Glow effect */}
               <motion.div
-                className="absolute inset-0 bg-green-500/0 group-hover:bg-green-500/20 blur-xl transition-all duration-500"
+                className="absolute inset-0 bg-blue-500/0 group-hover:bg-blue-500/20 blur-xl transition-all duration-500"
                 initial={{ scale: 0.8 }}
                 animate={{ scale: 1 }}
                 whileHover={{ scale: 1.2 }}
@@ -136,12 +136,12 @@ export default function InstructorsSection() {
                   </motion.div>
                   <div className="flex-1">
                     <motion.h3
-                      whileHover={{ x: 5, color: '#4ade80' }}
+                      whileHover={{ x: 5, color: '#3b82f6' }}
                       className="text-white font-bold text-xl mb-1 transition-colors"
                     >
                       {instructor.name}
                     </motion.h3>
-                    <p className="text-green-400 text-sm font-semibold mb-2">
+                    <p className="text-blue-400 text-sm font-semibold mb-2">
                       {instructor.title}
                     </p>
                   </div>
@@ -161,7 +161,7 @@ export default function InstructorsSection() {
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.2 + 0.5 }}
-                  className="flex items-center gap-2 text-green-400 text-sm"
+                  className="flex items-center gap-2 text-blue-400 text-sm"
                 >
                   <motion.span
                     animate={{ 

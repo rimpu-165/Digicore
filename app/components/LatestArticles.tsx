@@ -41,7 +41,7 @@ export default function LatestArticles() {
       author: 'David Kim',
       date: '12/09/2024',
       image: '₿',
-      gradient: 'from-green-500/20 to-emerald-500/20',
+      gradient: 'from-blue-500/20 to-purple-500/20',
     },
     {
       category: 'Technical Analysis',
@@ -59,7 +59,7 @@ export default function LatestArticles() {
       author: 'James Taylor',
       date: '12/08/2024',
       image: '📚',
-      gradient: 'from-teal-500/20 to-green-500/20',
+      gradient: 'from-teal-500/20 to-blue-500/20',
     },
   ];
 
@@ -80,7 +80,7 @@ export default function LatestArticles() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, type: 'spring' }}
-            className="text-5xl md:text-6xl font-bold text-green-400 mb-4"
+            className="text-5xl md:text-6xl font-bold text-blue-400 mb-4"
           >
             Latest Articles
           </motion.h2>
@@ -105,11 +105,11 @@ export default function LatestArticles() {
                 rotateY: 5,
                 z: 50
               }}
-              className="bg-gray-800/50 border border-green-500/30 rounded-2xl overflow-hidden hover:border-green-500 transition-all cursor-pointer group relative"
+              className="bg-gray-800/50 border border-blue-500/30 rounded-2xl overflow-hidden hover:border-blue-500 transition-all cursor-pointer group relative"
             >
               {/* Glow effect */}
               <motion.div
-                className="absolute inset-0 bg-green-500/0 group-hover:bg-green-500/20 blur-xl transition-all duration-500"
+                className="absolute inset-0 bg-blue-500/0 group-hover:bg-blue-500/20 blur-xl transition-all duration-500"
                 initial={{ scale: 0.8 }}
                 whileHover={{ scale: 1.2 }}
               />
@@ -131,7 +131,7 @@ export default function LatestArticles() {
                   {article.image}
                 </motion.div>
                 <motion.div
-                  className="absolute top-4 left-4 bg-green-500 text-white px-3 py-1 rounded-full text-xs font-bold"
+                  className="absolute top-4 left-4 bg-blue-500 text-white px-3 py-1 rounded-full text-xs font-bold"
                   animate={{ 
                     scale: [1, 1.1, 1]
                   }}
@@ -158,8 +158,8 @@ export default function LatestArticles() {
               {/* Content */}
               <div className="p-6 relative z-10">
                 <motion.h3
-                  whileHover={{ x: 5, color: '#4ade80' }}
-                  className="text-xl font-bold text-white mb-3 group-hover:text-green-400 transition-colors line-clamp-2"
+                  whileHover={{ x: 5, color: '#3b82f6' }}
+                  className="text-xl font-bold text-white mb-3 group-hover:text-blue-400 transition-colors line-clamp-2"
                 >
                   {article.title}
                 </motion.h3>
@@ -172,7 +172,7 @@ export default function LatestArticles() {
                 </div>
                 <motion.button
                   whileHover={{ x: 5 }}
-                  className="text-green-400 font-semibold flex items-center gap-2 group-hover:text-green-300 transition-colors"
+                  className="text-blue-400 font-semibold flex items-center gap-2 group-hover:text-blue-300 transition-colors"
                 >
                   Read More
                   <motion.span
@@ -196,12 +196,12 @@ export default function LatestArticles() {
           <motion.button
             whileHover={{ 
               scale: 1.1,
-              boxShadow: '0 0 30px rgba(74, 222, 128, 0.6)',
+              boxShadow: '0 0 30px rgba(59, 130, 246, 0.6)',
               y: -3
             }}
             whileTap={{ scale: 0.95 }}
             onClick={() => setShowMore(!showMore)}
-            className="bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-xl font-bold text-lg transition-all relative overflow-hidden group"
+            className="bg-blue-500 hover:bg-blue-600 text-white px-8 py-4 rounded-xl font-bold text-lg transition-all relative overflow-hidden group"
           >
             <motion.span
               animate={{ x: [0, 5, 0] }}

@@ -32,7 +32,7 @@ export default function BlogHero() {
             repeat: Infinity,
             ease: 'easeInOut',
           }}
-          className="absolute top-20 left-20 w-72 h-72 bg-green-500 rounded-full blur-3xl"
+          className="absolute top-20 left-20 w-72 h-72 bg-blue-500 rounded-full blur-3xl"
         />
         <motion.div
           animate={{
@@ -46,7 +46,7 @@ export default function BlogHero() {
             repeat: Infinity,
             ease: 'easeInOut',
           }}
-          className="absolute bottom-20 right-20 w-96 h-96 bg-green-400 rounded-full blur-3xl"
+          className="absolute bottom-20 right-20 w-96 h-96 bg-blue-400 rounded-full blur-3xl"
         />
       </div>
 
@@ -65,7 +65,7 @@ export default function BlogHero() {
               className="text-white inline-block"
               whileHover={{ 
                 scale: 1.05,
-                textShadow: '0 0 30px rgba(74, 222, 128, 0.8)'
+                textShadow: '0 0 30px rgba(59, 130, 246, 0.8)'
               }}
             >
               Trading Insights & Blog
@@ -94,13 +94,13 @@ export default function BlogHero() {
                 placeholder="Search article..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                whileFocus={{ scale: 1.02, boxShadow: '0 0 20px rgba(74, 222, 128, 0.3)' }}
-                className="w-full bg-gray-800/50 border-2 border-green-500/30 rounded-xl px-6 py-4 pl-12 text-white placeholder-gray-400 focus:border-green-500 focus:outline-none transition-all"
+                whileFocus={{ scale: 1.02, boxShadow: '0 0 20px rgba(59, 130, 246, 0.3)' }}
+                className="w-full bg-gray-800/50 border-2 border-blue-500/30 rounded-xl px-6 py-4 pl-12 text-white placeholder-gray-400 focus:border-blue-500 focus:outline-none transition-all"
               />
               <motion.span
                 animate={{ rotate: [0, 10, -10, 0] }}
                 transition={{ duration: 2, repeat: Infinity }}
-                className="absolute left-4 top-1/2 -translate-y-1/2 text-green-400 text-xl"
+                className="absolute left-4 top-1/2 -translate-y-1/2 text-blue-400 text-xl"
               >
                 🔍
               </motion.span>
@@ -123,14 +123,14 @@ export default function BlogHero() {
                 whileHover={{ 
                   scale: 1.1,
                   y: -3,
-                  boxShadow: '0 0 20px rgba(74, 222, 128, 0.5)'
+                  boxShadow: '0 0 20px rgba(59, 130, 246, 0.5)'
                 }}
                 whileTap={{ scale: 0.95 }}
                 onClick={() => setActiveCategory(category.name)}
                 className={`px-6 py-3 rounded-full font-semibold transition-all ${
                   activeCategory === category.name
-                    ? 'bg-green-500 text-white'
-                    : 'bg-gray-800/50 border border-green-500/30 text-gray-300 hover:border-green-500 hover:text-green-400'
+                    ? 'bg-blue-500 text-white'
+                    : 'bg-gray-800/50 border border-blue-500/30 text-gray-300 hover:border-blue-500 hover:text-blue-400'
                 }`}
               >
                 {category.name} ({category.count})

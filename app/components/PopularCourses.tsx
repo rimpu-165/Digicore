@@ -19,7 +19,7 @@ export default function PopularCourses() {
       price: 29999,
       originalPrice: 47000,
       image: '💻',
-      gradient: 'from-green-500/30 to-blue-500/30',
+      gradient: 'from-blue-500/30 to-purple-500/30',
     },
     {
       title: 'Technical Analysis Pro',
@@ -53,13 +53,13 @@ export default function PopularCourses() {
     <section id="courses" className="py-20 bg-gradient-to-b from-gray-900 to-black relative overflow-hidden">
       {/* Animated background */}
       <motion.div
-        animate={{ 
+        animate={{
           backgroundPosition: ['0% 0%', '100% 100%'],
         }}
         transition={{ duration: 20, repeat: Infinity, repeatType: 'reverse' }}
         className="absolute inset-0 opacity-5"
         style={{
-          backgroundImage: 'radial-gradient(circle at 20% 50%, rgba(74, 222, 128, 0.3) 0%, transparent 50%), radial-gradient(circle at 80% 80%, rgba(74, 222, 128, 0.3) 0%, transparent 50%)',
+          backgroundImage: 'radial-gradient(circle at 20% 50%, rgba(59, 130, 246, 0.3) 0%, transparent 50%), radial-gradient(circle at 80% 80%, rgba(59, 130, 246, 0.3) 0%, transparent 50%)',
           backgroundSize: '200% 200%',
         }}
       />
@@ -77,11 +77,11 @@ export default function PopularCourses() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, type: 'spring' }}
-            className="text-5xl md:text-6xl font-bold text-green-400 mb-4"
+            className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-blue-400 mb-4"
           >
             Our Popular Courses
           </motion.h2>
-          <p className="text-xl text-gray-400 max-w-3xl mx-auto">
+          <p className="text-base sm:text-lg md:text-xl text-gray-400 max-w-3xl mx-auto px-4">
             Choose from our comprehensive range of courses designed to take you from beginner to expert trader
           </p>
         </motion.div>
@@ -93,32 +93,32 @@ export default function PopularCourses() {
               initial={{ opacity: 0, y: 50, rotateY: -15 }}
               whileInView={{ opacity: 1, y: 0, rotateY: 0 }}
               viewport={{ once: true, margin: '-50px' }}
-              transition={{ 
-                duration: 0.6, 
+              transition={{
+                duration: 0.6,
                 delay: index * 0.15,
                 type: 'spring',
                 stiffness: 100
               }}
-              whileHover={{ 
-                y: -15, 
+              whileHover={{
+                y: -15,
                 scale: 1.03,
                 rotateY: 5,
                 z: 50
               }}
               onHoverStart={() => setHoveredIndex(index)}
               onHoverEnd={() => setHoveredIndex(null)}
-              className="bg-gray-800/50 border border-green-500/30 rounded-2xl overflow-hidden hover:border-green-500 transition-all group relative"
+              className="bg-gray-800/50 border border-blue-500/30 rounded-2xl overflow-hidden hover:border-blue-500 transition-all group relative"
             >
               {/* Glow effect on hover */}
               <motion.div
-                className="absolute inset-0 bg-green-500/0 group-hover:bg-green-500/20 blur-2xl transition-all duration-500"
+                className="absolute inset-0 bg-blue-500/0 group-hover:bg-blue-500/20 blur-2xl transition-all duration-500"
                 initial={{ scale: 0.8 }}
                 animate={{ scale: hoveredIndex === index ? 1.2 : 0.8 }}
               />
 
               <div className={`relative h-48 bg-gradient-to-br ${course.gradient} flex items-center justify-center overflow-hidden`}>
                 <motion.span
-                  animate={{ 
+                  animate={{
                     scale: hoveredIndex === index ? 1.2 : 1,
                     rotate: hoveredIndex === index ? [0, 10, -10, 0] : 0
                   }}
@@ -127,19 +127,19 @@ export default function PopularCourses() {
                 >
                   {course.image}
                 </motion.span>
-                
+
                 {/* Animated discount badge */}
                 <motion.div
                   initial={{ scale: 0, rotate: -180 }}
                   whileInView={{ scale: 1, rotate: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.2, type: 'spring' }}
-                  whileHover={{ 
+                  whileHover={{
                     scale: 1.2,
                     rotate: [0, -10, 10, 0],
-                    boxShadow: '0 0 20px rgba(74, 222, 128, 0.8)'
+                    boxShadow: '0 0 20px rgba(59, 130, 246, 0.8)'
                   }}
-                  className="absolute top-4 right-4 bg-gradient-to-r from-green-500 to-green-600 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg"
+                  className="absolute top-4 right-4 bg-gradient-to-r from-blue-500 to-blue-600 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg"
                 >
                   {course.discount}
                 </motion.div>
@@ -148,8 +148,8 @@ export default function PopularCourses() {
                 <motion.div
                   className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent"
                   animate={{ x: ['-100%', '200%'] }}
-                  transition={{ 
-                    duration: 3, 
+                  transition={{
+                    duration: 3,
                     repeat: Infinity,
                     repeatDelay: 2,
                     ease: 'linear'
@@ -161,7 +161,7 @@ export default function PopularCourses() {
                 <div className="flex items-center justify-between mb-2">
                   <motion.span
                     whileHover={{ scale: 1.1 }}
-                    className="text-green-400 text-sm font-semibold bg-green-500/10 px-2 py-1 rounded"
+                    className="text-blue-400 text-sm font-semibold bg-blue-500/10 px-2 py-1 rounded"
                   >
                     {course.level}
                   </motion.span>
@@ -170,12 +170,12 @@ export default function PopularCourses() {
                     className="flex items-center gap-1"
                   >
                     <motion.span
-                      animate={{ 
+                      animate={{
                         scale: [1, 1.2, 1],
                         rotate: [0, 15, 0]
                       }}
-                      transition={{ 
-                        duration: 2, 
+                      transition={{
+                        duration: 2,
                         repeat: Infinity,
                         delay: index * 0.3
                       }}
@@ -188,7 +188,7 @@ export default function PopularCourses() {
                   </motion.div>
                 </div>
                 <motion.h3
-                  whileHover={{ x: 5, color: '#4ade80' }}
+                  whileHover={{ x: 5, color: '#3b82f6' }}
                   className="text-2xl font-bold text-white mb-3 transition-colors"
                 >
                   {course.title}
@@ -198,7 +198,7 @@ export default function PopularCourses() {
                   {course.features.map((feature, i) => (
                     <motion.span
                       key={i}
-                      whileHover={{ scale: 1.1, color: '#4ade80' }}
+                      whileHover={{ scale: 1.1, color: '#3b82f6' }}
                       className="transition-colors"
                     >
                       {feature}
@@ -208,10 +208,10 @@ export default function PopularCourses() {
                 <div className="flex items-center justify-between mb-4">
                   <div>
                     <motion.span
-                      animate={{ 
+                      animate={{
                         scale: hoveredIndex === index ? [1, 1.1, 1] : 1
                       }}
-                      className="text-2xl font-bold text-green-400"
+                      className="text-2xl font-bold text-blue-400"
                     >
                       ₹{course.price.toLocaleString()}
                     </motion.span>
@@ -219,12 +219,12 @@ export default function PopularCourses() {
                   </div>
                 </div>
                 <motion.button
-                  whileHover={{ 
+                  whileHover={{
                     scale: 1.05,
-                    boxShadow: '0 0 25px rgba(74, 222, 128, 0.5)'
+                    boxShadow: '0 0 25px rgba(59, 130, 246, 0.5)'
                   }}
                   whileTap={{ scale: 0.95 }}
-                  className="w-full bg-green-500 hover:bg-green-600 text-white py-3 rounded-lg font-semibold transition-all relative overflow-hidden group/btn"
+                  className="w-full bg-blue-500 hover:bg-blue-600 text-white py-3 rounded-lg font-semibold transition-all relative overflow-hidden group/btn"
                 >
                   <motion.span
                     animate={{ x: [0, 5, 0] }}
@@ -253,13 +253,13 @@ export default function PopularCourses() {
         >
           <Link href="/courses">
             <motion.button
-              whileHover={{ 
+              whileHover={{
                 scale: 1.1,
-                boxShadow: '0 0 30px rgba(74, 222, 128, 0.6)',
+                boxShadow: '0 0 30px rgba(59, 130, 246, 0.6)',
                 y: -3
               }}
               whileTap={{ scale: 0.95 }}
-              className="bg-green-500 hover:bg-green-600 text-white px-10 py-4 rounded-xl font-bold text-lg flex items-center gap-3 mx-auto transition-all relative overflow-hidden group"
+              className="bg-blue-500 hover:bg-blue-600 text-white px-10 py-4 rounded-xl font-bold text-lg flex items-center gap-3 mx-auto transition-all relative overflow-hidden group"
             >
               <motion.span
                 animate={{ x: [0, 5, 0] }}

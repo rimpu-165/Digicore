@@ -12,7 +12,7 @@ export default function FreeResources() {
       description: 'Complete guide for beginners',
       downloads: '100+',
       icon: '📖',
-      gradient: 'from-green-400 to-emerald-500',
+      gradient: 'from-blue-400 to-purple-500',
     },
     {
       title: 'Technical Indicators Cheat Sheet',
@@ -51,7 +51,7 @@ export default function FreeResources() {
               repeat: Infinity,
               delay: i * 0.3,
             }}
-            className="absolute w-2 h-2 bg-green-400 rounded-full"
+            className="absolute w-2 h-2 bg-blue-400 rounded-full"
             style={{
               left: `${(i * 7) % 100}%`,
               top: `${(i * 11) % 100}%`,
@@ -73,7 +73,7 @@ export default function FreeResources() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, type: 'spring' }}
-            className="text-5xl md:text-6xl font-bold text-green-400 mb-4"
+            className="text-5xl md:text-6xl font-bold text-blue-400 mb-4"
           >
             Free Resources
           </motion.h2>
@@ -95,19 +95,19 @@ export default function FreeResources() {
               initial={{ opacity: 0, y: 50, rotateY: -15 }}
               whileInView={{ opacity: 1, y: 0, rotateY: 0 }}
               viewport={{ once: true, margin: '-50px' }}
-              transition={{ 
-                duration: 0.6, 
+              transition={{
+                duration: 0.6,
                 delay: index * 0.15,
                 type: 'spring',
                 stiffness: 100
               }}
-              whileHover={{ 
-                y: -15, 
+              whileHover={{
+                y: -15,
                 scale: 1.05,
                 rotateY: 5,
                 z: 50
               }}
-              className="bg-gray-800/50 border border-green-500/30 rounded-2xl p-6 hover:border-green-500 transition-all group relative overflow-hidden"
+              className="bg-gray-800/50 border border-blue-500/30 rounded-2xl p-6 hover:border-blue-500 transition-all group relative overflow-hidden"
             >
               {/* Animated background gradient */}
               <motion.div
@@ -118,19 +118,19 @@ export default function FreeResources() {
 
               {/* Glow effect */}
               <motion.div
-                className="absolute inset-0 bg-green-500/0 group-hover:bg-green-500/20 blur-xl transition-all duration-500"
+                className="absolute inset-0 bg-blue-500/0 group-hover:bg-blue-500/20 blur-xl transition-all duration-500"
                 initial={{ scale: 0.8 }}
                 whileHover={{ scale: 1.2 }}
               />
 
               <div className="relative z-10">
                 <motion.div
-                  animate={{ 
+                  animate={{
                     y: [0, -10, 0],
                     rotate: [0, 5, -5, 0]
                   }}
-                  transition={{ 
-                    duration: 3, 
+                  transition={{
+                    duration: 3,
                     repeat: Infinity,
                     delay: index * 0.3
                   }}
@@ -139,7 +139,7 @@ export default function FreeResources() {
                   {resource.icon}
                 </motion.div>
                 <motion.h3
-                  whileHover={{ x: 5, color: '#4ade80' }}
+                  whileHover={{ x: 5, color: '#3b82f6' }}
                   className="text-2xl font-bold text-white mb-2 transition-colors"
                 >
                   {resource.title}
@@ -148,27 +148,27 @@ export default function FreeResources() {
                   {resource.description}
                 </p>
                 <motion.div
-                  animate={{ 
+                  animate={{
                     scale: [1, 1.05, 1]
                   }}
-                  transition={{ 
-                    duration: 2, 
+                  transition={{
+                    duration: 2,
                     repeat: Infinity,
                     delay: index * 0.2
                   }}
-                  className="text-green-400 text-sm mb-4 font-semibold"
+                  className="text-blue-400 text-sm mb-4 font-semibold"
                 >
                   ⬇️ {resource.downloads} downloads
                 </motion.div>
                 <motion.button
                   onClick={() => handleDownload(index)}
-                  whileHover={{ 
+                  whileHover={{
                     scale: 1.05,
-                    boxShadow: '0 0 25px rgba(74, 222, 128, 0.5)'
+                    boxShadow: '0 0 25px rgba(59, 130, 246, 0.5)'
                   }}
                   whileTap={{ scale: 0.95 }}
                   disabled={downloadingIndex === index}
-                  className="w-full bg-green-500 hover:bg-green-600 text-white py-3 rounded-lg font-semibold transition-all relative overflow-hidden group/btn disabled:opacity-50"
+                  className="w-full bg-blue-500 hover:bg-blue-600 text-white py-3 rounded-lg font-semibold transition-all relative overflow-hidden group/btn disabled:opacity-50"
                 >
                   <AnimatePresence mode="wait">
                     {downloadingIndex === index ? (

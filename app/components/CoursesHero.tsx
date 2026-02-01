@@ -1,10 +1,14 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import dynamic from 'next/dynamic';
+
+const Courses3D = dynamic(() => import('./Courses3D'), { ssr: false });
 
 export default function CoursesHero() {
   return (
-    <section className="relative pt-32 pb-20 bg-gradient-to-b from-black via-gray-900 to-black overflow-hidden">
+    <section className="relative pt-20 sm:pt-24 md:pt-32 pb-12 sm:pb-16 md:pb-20 bg-gradient-to-b from-black via-gray-900 to-black overflow-hidden min-h-[50vh] sm:min-h-[60vh] md:min-h-[70vh]">
+      <Courses3D />
       {/* Animated background elements */}
       <div className="absolute inset-0 overflow-hidden">
         <motion.div
@@ -19,7 +23,7 @@ export default function CoursesHero() {
             repeat: Infinity,
             ease: 'easeInOut',
           }}
-          className="absolute top-20 left-20 w-72 h-72 bg-green-500 rounded-full blur-3xl"
+          className="absolute top-20 left-20 w-48 md:w-72 h-48 md:h-72 bg-blue-500 rounded-full blur-3xl"
         />
         <motion.div
           animate={{
@@ -33,26 +37,26 @@ export default function CoursesHero() {
             repeat: Infinity,
             ease: 'easeInOut',
           }}
-          className="absolute bottom-20 right-20 w-96 h-96 bg-green-400 rounded-full blur-3xl"
+          className="absolute bottom-20 right-20 w-64 md:w-96 h-64 md:h-96 bg-blue-400 rounded-full blur-3xl"
         />
       </div>
 
-      <div className="container mx-auto px-4 relative z-10">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center max-w-4xl mx-auto">
           <motion.h1
             initial={{ opacity: 0, y: 30, scale: 0.9 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             transition={{ duration: 0.8, type: 'spring', stiffness: 100 }}
-            className="text-6xl md:text-7xl lg:text-8xl font-bold mb-6"
+            className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold mb-4 md:mb-6"
           >
             <motion.span
               initial={{ opacity: 0, x: -50 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              className="text-green-400 inline-block"
+              className="text-blue-400 inline-block"
               whileHover={{ 
                 scale: 1.05,
-                textShadow: '0 0 30px rgba(74, 222, 128, 0.8)'
+                textShadow: '0 0 30px rgba(59, 130, 246, 0.8)'
               }}
             >
               Our Courses
@@ -63,7 +67,7 @@ export default function CoursesHero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
-            className="text-xl md:text-2xl text-gray-300 leading-relaxed"
+            className="text-base sm:text-lg md:text-xl lg:text-2xl text-gray-300 leading-relaxed px-4"
           >
             Choose from our comprehensive range of courses designed to take you from beginner to expert trader
           </motion.p>

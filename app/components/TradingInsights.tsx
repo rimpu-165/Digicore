@@ -13,7 +13,7 @@ export default function TradingInsights() {
       date: 'Dec 10, 2024',
       readTime: '8 min read',
       image: '📱',
-      gradient: 'from-green-500/30 to-blue-500/30',
+      gradient: 'from-blue-500/30 to-purple-500/30',
     },
     {
       title: 'The Psychology Behind Successful Trading',
@@ -37,13 +37,13 @@ export default function TradingInsights() {
     <section id="blog" className="py-20 bg-gradient-to-b from-black to-gray-900 relative overflow-hidden">
       {/* Animated background */}
       <motion.div
-        animate={{ 
+        animate={{
           backgroundPosition: ['0% 0%', '100% 100%'],
         }}
         transition={{ duration: 15, repeat: Infinity, repeatType: 'reverse' }}
         className="absolute inset-0 opacity-5"
         style={{
-          backgroundImage: 'linear-gradient(45deg, transparent 30%, rgba(74, 222, 128, 0.1) 50%, transparent 70%)',
+          backgroundImage: 'linear-gradient(45deg, transparent 30%, rgba(59, 130, 246, 0.1) 50%, transparent 70%)',
           backgroundSize: '200% 200%',
         }}
       />
@@ -61,7 +61,7 @@ export default function TradingInsights() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, type: 'spring' }}
-            className="text-5xl md:text-6xl font-bold text-green-400 mb-4"
+            className="text-5xl md:text-6xl font-bold text-blue-400 mb-4"
           >
             Latest Trading Insights
           </motion.h2>
@@ -83,32 +83,32 @@ export default function TradingInsights() {
               initial={{ opacity: 0, y: 50, rotateX: -15 }}
               whileInView={{ opacity: 1, y: 0, rotateX: 0 }}
               viewport={{ once: true, margin: '-50px' }}
-              transition={{ 
-                duration: 0.6, 
+              transition={{
+                duration: 0.6,
                 delay: index * 0.15,
                 type: 'spring',
                 stiffness: 100
               }}
-              whileHover={{ 
-                y: -15, 
+              whileHover={{
+                y: -15,
                 scale: 1.03,
                 rotateY: 5,
                 z: 50
               }}
               onHoverStart={() => setHoveredIndex(index)}
               onHoverEnd={() => setHoveredIndex(null)}
-              className="bg-gray-800/50 border border-green-500/30 rounded-2xl overflow-hidden hover:border-green-500 transition-all cursor-pointer group relative"
+              className="bg-gray-800/50 border border-blue-500/30 rounded-2xl overflow-hidden hover:border-blue-500 transition-all cursor-pointer group relative"
             >
               {/* Glow effect */}
               <motion.div
-                className="absolute inset-0 bg-green-500/0 group-hover:bg-green-500/20 blur-xl transition-all duration-500"
+                className="absolute inset-0 bg-blue-500/0 group-hover:bg-blue-500/20 blur-xl transition-all duration-500"
                 initial={{ scale: 0.8 }}
                 animate={{ scale: hoveredIndex === index ? 1.2 : 0.8 }}
               />
 
               <div className={`relative h-48 bg-gradient-to-br ${insight.gradient} flex items-center justify-center overflow-hidden`}>
                 <motion.span
-                  animate={{ 
+                  animate={{
                     scale: hoveredIndex === index ? 1.3 : 1,
                     rotate: hoveredIndex === index ? [0, 10, -10, 0] : 0
                   }}
@@ -117,13 +117,13 @@ export default function TradingInsights() {
                 >
                   {insight.image}
                 </motion.span>
-                
+
                 {/* Shimmer effect */}
                 <motion.div
                   className="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent"
                   animate={{ x: ['-100%', '200%'] }}
-                  transition={{ 
-                    duration: 3, 
+                  transition={{
+                    duration: 3,
                     repeat: Infinity,
                     repeatDelay: 2,
                     ease: 'linear'
@@ -140,8 +140,8 @@ export default function TradingInsights() {
 
               <div className="p-6 relative z-10">
                 <motion.h3
-                  whileHover={{ x: 5, color: '#4ade80' }}
-                  className="text-xl font-bold text-white mb-3 group-hover:text-green-400 transition-colors line-clamp-2"
+                  whileHover={{ x: 5, color: '#3b82f6' }}
+                  className="text-xl font-bold text-white mb-3 group-hover:text-blue-400 transition-colors line-clamp-2"
                 >
                   {insight.title}
                 </motion.h3>
@@ -168,7 +168,7 @@ export default function TradingInsights() {
               <motion.div
                 initial={{ opacity: 0, x: -20 }}
                 whileHover={{ opacity: 1, x: 0 }}
-                className="absolute bottom-6 right-6 text-green-400 font-semibold flex items-center gap-2"
+                className="absolute bottom-6 right-6 text-blue-400 font-semibold flex items-center gap-2"
               >
                 Read More
                 <motion.span
@@ -189,13 +189,13 @@ export default function TradingInsights() {
           className="text-center"
         >
           <motion.button
-            whileHover={{ 
+            whileHover={{
               scale: 1.1,
-              boxShadow: '0 0 30px rgba(74, 222, 128, 0.6)',
+              boxShadow: '0 0 30px rgba(59, 130, 246, 0.6)',
               y: -3
             }}
             whileTap={{ scale: 0.95 }}
-            className="bg-green-500 hover:bg-green-600 text-white px-10 py-4 rounded-xl font-bold text-lg flex items-center gap-3 mx-auto transition-all relative overflow-hidden group"
+            className="bg-blue-500 hover:bg-blue-600 text-white px-10 py-4 rounded-xl font-bold text-lg flex items-center gap-3 mx-auto transition-all relative overflow-hidden group"
           >
             <motion.span
               animate={{ x: [0, 5, 0] }}

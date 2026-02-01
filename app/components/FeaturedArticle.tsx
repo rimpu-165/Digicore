@@ -11,11 +11,11 @@ export default function FeaturedArticle() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-100px' }}
           transition={{ duration: 0.6 }}
-          className="bg-gray-800/50 border border-green-500/30 rounded-2xl overflow-hidden hover:border-green-500 transition-all group relative"
+          className="bg-gray-800/50 border border-blue-500/30 rounded-2xl overflow-hidden hover:border-blue-500 transition-all group relative"
         >
           {/* Glow effect */}
           <motion.div
-            className="absolute inset-0 bg-green-500/0 group-hover:bg-green-500/20 blur-xl transition-all duration-500"
+            className="absolute inset-0 bg-blue-500/0 group-hover:bg-blue-500/20 blur-xl transition-all duration-500"
             initial={{ scale: 0.8 }}
             whileHover={{ scale: 1.2 }}
           />
@@ -28,16 +28,16 @@ export default function FeaturedArticle() {
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
               whileHover={{ scale: 1.05 }}
-              className="relative h-64 lg:h-full bg-gradient-to-br from-green-500/20 to-blue-500/20 rounded-xl overflow-hidden"
+              className="relative h-64 lg:h-full bg-gradient-to-br from-blue-500/20 to-blue-500/20 rounded-xl overflow-hidden"
             >
               <div className="absolute inset-0 flex items-center justify-center text-9xl">
                 📱
               </div>
               <motion.div
-                className="absolute top-4 left-4 bg-green-500 text-white px-4 py-2 rounded-full text-sm font-bold"
+                className="absolute top-4 left-4 bg-blue-500 text-white px-4 py-2 rounded-full text-sm font-bold"
                 animate={{ 
                   scale: [1, 1.1, 1],
-                  boxShadow: ['0 0 0px rgba(74, 222, 128, 0)', '0 0 20px rgba(74, 222, 128, 0.8)', '0 0 0px rgba(74, 222, 128, 0)']
+                  boxShadow: ['0 0 0px rgba(59, 130, 246, 0)', '0 0 20px rgba(59, 130, 246, 0.8)', '0 0 0px rgba(59, 130, 246, 0)']
                 }}
                 transition={{ duration: 2, repeat: Infinity }}
               >
@@ -54,11 +54,11 @@ export default function FeaturedArticle() {
                 transition={{ duration: 0.6, delay: 0.2 }}
                 className="mb-4"
               >
-                <span className="inline-block bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-sm font-semibold mb-4">
+                <span className="inline-block bg-blue-500/20 text-blue-400 px-3 py-1 rounded-full text-sm font-semibold mb-4">
                   Technical Analysis
                 </span>
                 <motion.h2
-                  whileHover={{ x: 5, color: '#4ade80' }}
+                  whileHover={{ x: 5, color: '#3b82f6' }}
                   className="text-3xl md:text-4xl font-bold text-white mb-4 transition-colors"
                 >
                   Understanding Candlestick Patterns: A Complete Guide for Traders
@@ -81,8 +81,8 @@ export default function FeaturedArticle() {
                       whileInView={{ opacity: 1, scale: 1 }}
                       viewport={{ once: true }}
                       transition={{ delay: 0.4 + i * 0.1 }}
-                      whileHover={{ scale: 1.1, backgroundColor: '#4ade80' }}
-                      className="bg-gray-700/50 text-gray-300 px-4 py-2 rounded-full text-sm hover:bg-green-500 hover:text-white transition-colors cursor-pointer"
+                      whileHover={{ scale: 1.1, backgroundColor: '#3b82f6' }}
+                      className="bg-gray-700/50 text-gray-300 px-4 py-2 rounded-full text-sm hover:bg-blue-500 hover:text-white transition-colors cursor-pointer"
                     >
                       {tag}
                     </motion.span>
@@ -91,11 +91,11 @@ export default function FeaturedArticle() {
                 <motion.button
                   whileHover={{ 
                     scale: 1.05,
-                    boxShadow: '0 0 25px rgba(74, 222, 128, 0.5)',
+                    boxShadow: '0 0 25px rgba(59, 130, 246, 0.5)',
                     x: 5
                   }}
                   whileTap={{ scale: 0.95 }}
-                  className="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-lg font-semibold transition-all w-fit"
+                  className="inline-flex items-center gap-2 bg-blue-500 hover:bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold transition-all w-fit"
                 >
                   Read More
                   <motion.span

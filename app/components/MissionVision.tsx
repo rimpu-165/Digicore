@@ -10,12 +10,12 @@ export default function MissionVision() {
         <motion.div
           animate={{ rotate: 360 }}
           transition={{ duration: 20, repeat: Infinity, ease: 'linear' }}
-          className="absolute top-10 right-10 w-64 h-64 border border-green-500/30 rounded-full"
+          className="absolute top-10 right-10 w-64 h-64 border border-blue-500/30 rounded-full"
         />
         <motion.div
           animate={{ rotate: -360 }}
           transition={{ duration: 25, repeat: Infinity, ease: 'linear' }}
-          className="absolute bottom-10 left-10 w-96 h-96 border border-green-500/20 rounded-full"
+          className="absolute bottom-10 left-10 w-96 h-96 border border-blue-500/20 rounded-full"
         />
       </div>
 
@@ -27,11 +27,11 @@ export default function MissionVision() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: '-100px' }}
             transition={{ duration: 0.6 }}
-            className="bg-gray-800/50 border border-green-500/30 rounded-2xl p-8 hover:border-green-500 transition-all group relative overflow-hidden"
+            className="bg-gray-800/50 border border-blue-500/30 rounded-2xl p-8 hover:border-blue-500 transition-all group relative overflow-hidden"
           >
             {/* Glow effect */}
             <motion.div
-              className="absolute inset-0 bg-green-500/0 group-hover:bg-green-500/10 blur-xl transition-all duration-500"
+              className="absolute inset-0 bg-blue-500/0 group-hover:bg-blue-500/10 blur-xl transition-all duration-500"
               initial={{ scale: 0.8 }}
               whileHover={{ scale: 1.2 }}
             />
@@ -50,13 +50,13 @@ export default function MissionVision() {
                     duration: 3, 
                     repeat: Infinity
                   }}
-                  className="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center text-2xl"
+                  className="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center text-2xl"
                 >
                   🎯
                 </motion.div>
                 <motion.h2
-                  whileHover={{ x: 5, color: '#4ade80' }}
-                  className="text-3xl font-bold text-green-400 transition-colors"
+                  whileHover={{ x: 5, color: '#3b82f6' }}
+                  className="text-3xl font-bold text-blue-400 transition-colors"
                 >
                   Our Mission
                 </motion.h2>
@@ -79,11 +79,11 @@ export default function MissionVision() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: '-100px' }}
             transition={{ duration: 0.6 }}
-            className="bg-gray-800/50 border border-green-500/30 rounded-2xl p-8 hover:border-green-500 transition-all group relative overflow-hidden"
+            className="bg-gray-800/50 border border-blue-500/30 rounded-2xl p-8 hover:border-blue-500 transition-all group relative overflow-hidden"
           >
             {/* Glow effect */}
             <motion.div
-              className="absolute inset-0 bg-green-500/0 group-hover:bg-green-500/10 blur-xl transition-all duration-500"
+              className="absolute inset-0 bg-blue-500/0 group-hover:bg-blue-500/10 blur-xl transition-all duration-500"
               initial={{ scale: 0.8 }}
               whileHover={{ scale: 1.2 }}
             />
@@ -102,13 +102,13 @@ export default function MissionVision() {
                     duration: 3, 
                     repeat: Infinity
                   }}
-                  className="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center text-2xl"
+                  className="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center text-2xl"
                 >
                   👁️
                 </motion.div>
                 <motion.h2
-                  whileHover={{ x: 5, color: '#4ade80' }}
-                  className="text-3xl font-bold text-green-400 transition-colors"
+                  whileHover={{ x: 5, color: '#3b82f6' }}
+                  className="text-3xl font-bold text-blue-400 transition-colors"
                 >
                   Our Vision
                 </motion.h2>

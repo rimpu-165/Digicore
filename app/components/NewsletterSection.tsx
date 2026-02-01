@@ -14,11 +14,11 @@ export default function NewsletterSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-100px' }}
           transition={{ duration: 0.6 }}
-          className="bg-gradient-to-r from-green-600/20 via-green-500/20 to-green-600/20 border border-green-500/30 rounded-2xl p-8 hover:border-green-500 transition-all group relative overflow-hidden max-w-4xl mx-auto"
+          className="bg-gradient-to-r from-blue-600/20 via-blue-500/20 to-blue-600/20 border border-blue-500/30 rounded-2xl p-8 hover:border-blue-500 transition-all group relative overflow-hidden max-w-4xl mx-auto"
         >
           {/* Glow effect */}
           <motion.div
-            className="absolute inset-0 bg-green-500/0 group-hover:bg-green-500/10 blur-xl transition-all duration-500"
+            className="absolute inset-0 bg-blue-500/0 group-hover:bg-blue-500/10 blur-xl transition-all duration-500"
             initial={{ scale: 0.8 }}
             whileHover={{ scale: 1.2 }}
           />
@@ -29,7 +29,7 @@ export default function NewsletterSection() {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, type: 'spring' }}
-              className="text-4xl font-bold text-green-400 mb-4"
+              className="text-4xl font-bold text-blue-400 mb-4"
             >
               Stay Updated with Trading Insights
             </motion.h2>
@@ -55,16 +55,16 @@ export default function NewsletterSection() {
                 placeholder="Enter your email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                whileFocus={{ scale: 1.02, boxShadow: '0 0 20px rgba(74, 222, 128, 0.3)' }}
-                className="flex-1 bg-gray-800/50 border-2 border-green-500/30 rounded-xl px-6 py-4 text-white placeholder-gray-400 focus:border-green-500 focus:outline-none transition-all"
+                whileFocus={{ scale: 1.02, boxShadow: '0 0 20px rgba(59, 130, 246, 0.3)' }}
+                className="flex-1 bg-gray-800/50 border-2 border-blue-500/30 rounded-xl px-6 py-4 text-white placeholder-gray-400 focus:border-blue-500 focus:outline-none transition-all"
               />
               <motion.button
                 whileHover={{ 
                   scale: 1.05,
-                  boxShadow: '0 0 25px rgba(74, 222, 128, 0.5)'
+                  boxShadow: '0 0 25px rgba(59, 130, 246, 0.5)'
                 }}
                 whileTap={{ scale: 0.95 }}
-                className="bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-xl font-bold transition-all relative overflow-hidden"
+                className="bg-blue-500 hover:bg-blue-600 text-white px-8 py-4 rounded-xl font-bold transition-all relative overflow-hidden"
               >
                 <motion.span
                   animate={{ x: [0, 5, 0] }}

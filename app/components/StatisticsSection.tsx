@@ -11,9 +11,9 @@ export default function StatisticsSection() {
   ];
 
   return (
-    <section className="py-20 bg-gradient-to-b from-gray-900 to-black relative overflow-hidden">
+    <section className="py-12 sm:py-16 md:py-20 bg-gradient-to-b from-gray-900 to-black relative overflow-hidden">
       <div className="container mx-auto px-4">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 md:gap-8">
           {stats.map((stat, index) => (
             <motion.div
               key={stat.label}
@@ -32,11 +32,11 @@ export default function StatisticsSection() {
                 rotateY: 5,
                 z: 50
               }}
-              className="bg-gray-800/50 border border-green-500/30 rounded-2xl p-8 text-center hover:border-green-500 transition-all cursor-pointer group relative overflow-hidden"
+              className="bg-gray-800/50 border border-blue-500/30 rounded-2xl p-4 sm:p-6 md:p-8 text-center hover:border-blue-500 transition-all cursor-pointer group relative overflow-hidden"
             >
               {/* Glow effect */}
               <motion.div
-                className="absolute inset-0 bg-green-500/0 group-hover:bg-green-500/20 blur-xl transition-all duration-500"
+                className="absolute inset-0 bg-blue-500/0 group-hover:bg-blue-500/20 blur-xl transition-all duration-500"
                 initial={{ scale: 0.8 }}
                 whileHover={{ scale: 1.2 }}
               />
@@ -52,7 +52,7 @@ export default function StatisticsSection() {
                     repeat: Infinity,
                     delay: index * 0.3
                   }}
-                  className="text-5xl mb-4"
+                  className="text-3xl sm:text-4xl md:text-5xl mb-3 sm:mb-4"
                 >
                   {stat.icon}
                 </motion.div>
@@ -61,11 +61,11 @@ export default function StatisticsSection() {
                   whileInView={{ opacity: 1 }}
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.2 + 0.3 }}
-                  className="text-5xl md:text-6xl font-bold text-green-400 mb-3 group-hover:text-green-300 transition-colors"
+                  className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-blue-400 mb-2 sm:mb-3 group-hover:text-blue-300 transition-colors"
                 >
                   {stat.value}
                 </motion.div>
-                <div className="text-gray-400 text-lg group-hover:text-gray-300 transition-colors font-semibold">
+                <div className="text-gray-400 text-sm sm:text-base md:text-lg group-hover:text-gray-300 transition-colors font-semibold">
                   {stat.label}
                 </div>
               </div>

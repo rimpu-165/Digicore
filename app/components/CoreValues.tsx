@@ -8,7 +8,7 @@ export default function CoreValues() {
       icon: '🎯',
       title: 'Excellence',
       description: 'We maintain the highest standards in trading education and support.',
-      gradient: 'from-green-400 to-emerald-500',
+      gradient: 'from-blue-400 to-purple-500',
     },
     {
       icon: '👥',
@@ -40,7 +40,7 @@ export default function CoreValues() {
         transition={{ duration: 20, repeat: Infinity, repeatType: 'reverse' }}
         className="absolute inset-0 opacity-5"
         style={{
-          backgroundImage: 'radial-gradient(circle at 20% 50%, rgba(74, 222, 128, 0.3) 0%, transparent 50%), radial-gradient(circle at 80% 80%, rgba(74, 222, 128, 0.3) 0%, transparent 50%)',
+          backgroundImage: 'radial-gradient(circle at 20% 50%, rgba(59, 130, 246, 0.3) 0%, transparent 50%), radial-gradient(circle at 80% 80%, rgba(59, 130, 246, 0.3) 0%, transparent 50%)',
           backgroundSize: '200% 200%',
         }}
       />
@@ -58,7 +58,7 @@ export default function CoreValues() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, type: 'spring' }}
-            className="text-5xl md:text-6xl font-bold text-green-400 mb-4"
+            className="text-5xl md:text-6xl font-bold text-blue-400 mb-4"
           >
             Our Core Values
           </motion.h2>
@@ -92,7 +92,7 @@ export default function CoreValues() {
                 rotateY: 5,
                 z: 50
               }}
-              className="bg-gray-800/50 border border-green-500/30 rounded-2xl p-6 hover:border-green-500 transition-all cursor-pointer group relative overflow-hidden text-center"
+              className="bg-gray-800/50 border border-blue-500/30 rounded-2xl p-6 hover:border-blue-500 transition-all cursor-pointer group relative overflow-hidden text-center"
             >
               {/* Animated background gradient */}
               <motion.div
@@ -103,7 +103,7 @@ export default function CoreValues() {
 
               {/* Glow effect */}
               <motion.div
-                className="absolute inset-0 bg-green-500/0 group-hover:bg-green-500/20 blur-xl transition-all duration-500"
+                className="absolute inset-0 bg-blue-500/0 group-hover:bg-blue-500/20 blur-xl transition-all duration-500"
                 initial={{ scale: 0.8 }}
                 whileHover={{ scale: 1.2 }}
               />
@@ -124,8 +124,8 @@ export default function CoreValues() {
                   {value.icon}
                 </motion.div>
                 <motion.h3
-                  whileHover={{ scale: 1.1, color: '#4ade80' }}
-                  className="text-2xl font-bold text-white mb-3 group-hover:text-green-400 transition-colors"
+                  whileHover={{ scale: 1.1, color: '#3b82f6' }}
+                  className="text-2xl font-bold text-white mb-3 group-hover:text-blue-400 transition-colors"
                 >
                   {value.title}
                 </motion.h3>

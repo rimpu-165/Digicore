@@ -23,18 +23,18 @@ export default function ContactForm() {
       whileInView={{ opacity: 1, x: 0 }}
       viewport={{ once: true, margin: '-50px' }}
       transition={{ duration: 0.6 }}
-      className="bg-gray-800/50 border border-green-500/30 rounded-2xl p-8 hover:border-green-500 transition-all group relative overflow-hidden"
+      className="bg-gray-800/50 border border-blue-500/30 rounded-2xl p-8 hover:border-blue-500 transition-all group relative overflow-hidden"
     >
       {/* Glow effect */}
       <motion.div
-        className="absolute inset-0 bg-green-500/0 group-hover:bg-green-500/10 blur-xl transition-all duration-500"
+        className="absolute inset-0 bg-blue-500/0 group-hover:bg-blue-500/10 blur-xl transition-all duration-500"
         initial={{ scale: 0.8 }}
         whileHover={{ scale: 1.2 }}
       />
 
       <div className="relative z-10">
         <motion.h2
-          whileHover={{ x: 5, color: '#4ade80' }}
+          whileHover={{ x: 5, color: '#3b82f6' }}
           className="text-3xl font-bold text-white mb-6 transition-colors"
         >
           Send Us a Message
@@ -55,7 +55,7 @@ export default function ContactForm() {
             >
               <label className="block text-white mb-2 font-semibold">{field.label}</label>
               <div className="relative">
-                <span className="absolute left-4 top-1/2 -translate-y-1/2 text-green-400 text-xl">
+                <span className="absolute left-4 top-1/2 -translate-y-1/2 text-blue-400 text-xl">
                   {field.icon}
                 </span>
                 <motion.input
@@ -63,8 +63,8 @@ export default function ContactForm() {
                   placeholder={field.placeholder}
                   value={formData[field.name as keyof typeof formData]}
                   onChange={(e) => setFormData({ ...formData, [field.name]: e.target.value })}
-                  whileFocus={{ scale: 1.02, boxShadow: '0 0 20px rgba(74, 222, 128, 0.3)' }}
-                  className="w-full bg-gray-900/50 border-2 border-green-500/30 rounded-xl px-6 py-4 pl-12 text-white placeholder-gray-400 focus:border-green-500 focus:outline-none transition-all"
+                  whileFocus={{ scale: 1.02, boxShadow: '0 0 20px rgba(59, 130, 246, 0.3)' }}
+                  className="w-full bg-gray-900/50 border-2 border-blue-500/30 rounded-xl px-6 py-4 pl-12 text-white placeholder-gray-400 focus:border-blue-500 focus:outline-none transition-all"
                 />
               </div>
             </motion.div>
@@ -81,8 +81,8 @@ export default function ContactForm() {
               <motion.select
                 value={formData.subject}
                 onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-                whileFocus={{ scale: 1.02, boxShadow: '0 0 20px rgba(74, 222, 128, 0.3)' }}
-                className="w-full bg-gray-900/50 border-2 border-green-500/30 rounded-xl px-6 py-4 text-white focus:border-green-500 focus:outline-none transition-all appearance-none"
+                whileFocus={{ scale: 1.02, boxShadow: '0 0 20px rgba(59, 130, 246, 0.3)' }}
+                className="w-full bg-gray-900/50 border-2 border-blue-500/30 rounded-xl px-6 py-4 text-white focus:border-blue-500 focus:outline-none transition-all appearance-none"
               >
                 <option value="">Select a subject</option>
                 <option value="general">General Inquiry</option>
@@ -90,7 +90,7 @@ export default function ContactForm() {
                 <option value="support">Technical Support</option>
                 <option value="other">Other</option>
               </motion.select>
-              <span className="absolute right-4 top-1/2 -translate-y-1/2 text-green-400">▼</span>
+              <span className="absolute right-4 top-1/2 -translate-y-1/2 text-blue-400">▼</span>
             </div>
           </motion.div>
 
@@ -105,9 +105,9 @@ export default function ContactForm() {
               placeholder="Tell us how we can help you..."
               value={formData.message}
               onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-              whileFocus={{ scale: 1.02, boxShadow: '0 0 20px rgba(74, 222, 128, 0.3)' }}
+              whileFocus={{ scale: 1.02, boxShadow: '0 0 20px rgba(59, 130, 246, 0.3)' }}
               rows={6}
-              className="w-full bg-gray-900/50 border-2 border-green-500/30 rounded-xl px-6 py-4 text-white placeholder-gray-400 focus:border-green-500 focus:outline-none transition-all resize-none"
+              className="w-full bg-gray-900/50 border-2 border-blue-500/30 rounded-xl px-6 py-4 text-white placeholder-gray-400 focus:border-blue-500 focus:outline-none transition-all resize-none"
             />
           </motion.div>
 
@@ -115,11 +115,11 @@ export default function ContactForm() {
             type="submit"
             whileHover={{ 
               scale: 1.05,
-              boxShadow: '0 0 30px rgba(74, 222, 128, 0.6)',
+              boxShadow: '0 0 30px rgba(59, 130, 246, 0.6)',
               y: -2
             }}
             whileTap={{ scale: 0.95 }}
-            className="w-full bg-green-500 hover:bg-green-600 text-white py-4 rounded-xl font-bold text-lg transition-all relative overflow-hidden group/btn"
+            className="w-full bg-blue-500 hover:bg-blue-600 text-white py-4 rounded-xl font-bold text-lg transition-all relative overflow-hidden group/btn"
           >
             <motion.span
               animate={{ x: [0, 5, 0] }}

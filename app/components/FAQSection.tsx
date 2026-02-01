@@ -92,7 +92,7 @@ export default function FAQSection() {
               whileHover={{ 
                 scale: 1.1,
                 y: -3,
-                boxShadow: '0 0 20px rgba(74, 222, 128, 0.5)'
+                boxShadow: '0 0 20px rgba(59, 130, 246, 0.5)'
               }}
               whileTap={{ scale: 0.95 }}
               onClick={() => {
@@ -101,8 +101,8 @@ export default function FAQSection() {
               }}
               className={`px-6 py-3 rounded-full font-semibold transition-all ${
                 selectedCategory === category
-                  ? 'bg-green-500 text-white'
-                  : 'bg-gray-800/50 border border-green-500/30 text-gray-300 hover:border-green-500 hover:text-green-400'
+                  ? 'bg-blue-500 text-white'
+                  : 'bg-gray-800/50 border border-blue-500/30 text-gray-300 hover:border-blue-500 hover:text-blue-400'
               }`}
             >
               {category}
@@ -119,7 +119,7 @@ export default function FAQSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-50px' }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="bg-gray-800/50 border border-green-500/30 rounded-xl overflow-hidden hover:border-green-500 transition-all group"
+              className="bg-gray-800/50 border border-blue-500/30 rounded-xl overflow-hidden hover:border-blue-500 transition-all group"
             >
               <motion.button
                 onClick={() => setOpenIndex(openIndex === index ? null : index)}
@@ -132,17 +132,17 @@ export default function FAQSection() {
                       rotate: openIndex === index ? 180 : 0,
                       scale: openIndex === index ? 1.2 : 1
                     }}
-                    className="text-green-400 text-2xl"
+                    className="text-blue-400 text-2xl"
                   >
                     ❓
                   </motion.span>
-                  <h3 className="text-lg font-bold text-white group-hover:text-green-400 transition-colors flex-1">
+                  <h3 className="text-lg font-bold text-white group-hover:text-blue-400 transition-colors flex-1">
                     {faq.question}
                   </h3>
                 </div>
                 <motion.span
                   animate={{ rotate: openIndex === index ? 180 : 0 }}
-                  className="text-green-400 text-2xl"
+                  className="text-blue-400 text-2xl"
                 >
                   ▼
                 </motion.span>

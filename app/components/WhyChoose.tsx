@@ -9,7 +9,7 @@ export default function WhyChoose() {
       icon: '📈',
       title: 'Proven Strategies',
       description: 'Learn battle-tested trading strategies used by professional traders',
-      color: 'from-green-400 to-green-600',
+      color: 'from-blue-400 to-blue-600',
     },
     {
       icon: '🎓',
@@ -38,12 +38,12 @@ export default function WhyChoose() {
         <motion.div
           animate={{ rotate: 360 }}
           transition={{ duration: 20, repeat: Infinity, ease: 'linear' }}
-          className="absolute top-10 right-10 w-64 h-64 border border-green-500/30 rounded-full"
+          className="absolute top-10 right-10 w-64 h-64 border border-blue-500/30 rounded-full"
         />
         <motion.div
           animate={{ rotate: -360 }}
           transition={{ duration: 25, repeat: Infinity, ease: 'linear' }}
-          className="absolute bottom-10 left-10 w-96 h-96 border border-green-500/20 rounded-full"
+          className="absolute bottom-10 left-10 w-96 h-96 border border-blue-500/20 rounded-full"
         />
       </div>
 
@@ -60,9 +60,9 @@ export default function WhyChoose() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, type: 'spring' }}
-            className="text-5xl md:text-6xl font-bold text-green-400 mb-4"
+            className="text-5xl md:text-6xl font-bold text-blue-400 mb-4"
           >
-            Why Choose DigiCore?
+            Why Choose Evercrest Commercial Brokers?
           </motion.h2>
           <motion.p
             initial={{ opacity: 0 }}
@@ -82,19 +82,19 @@ export default function WhyChoose() {
               initial={{ opacity: 0, y: 50, rotateX: -90 }}
               whileInView={{ opacity: 1, y: 0, rotateX: 0 }}
               viewport={{ once: true, margin: '-50px' }}
-              transition={{ 
-                duration: 0.6, 
+              transition={{
+                duration: 0.6,
                 delay: index * 0.15,
                 type: 'spring',
                 stiffness: 100
               }}
-              whileHover={{ 
-                y: -15, 
+              whileHover={{
+                y: -15,
                 scale: 1.05,
                 rotateY: 5,
                 z: 50
               }}
-              className="bg-gray-800/50 border border-green-500/30 rounded-2xl p-6 hover:border-green-500 transition-all cursor-pointer group relative overflow-hidden"
+              className="bg-gray-800/50 border border-blue-500/30 rounded-2xl p-6 hover:border-blue-500 transition-all cursor-pointer group relative overflow-hidden"
             >
               {/* Animated background gradient */}
               <motion.div
@@ -102,22 +102,22 @@ export default function WhyChoose() {
                 initial={{ scale: 0 }}
                 whileHover={{ scale: 1 }}
               />
-              
+
               {/* Glow effect */}
               <motion.div
-                className="absolute inset-0 bg-green-500/0 group-hover:bg-green-500/20 blur-xl transition-all duration-500"
+                className="absolute inset-0 bg-blue-500/0 group-hover:bg-blue-500/20 blur-xl transition-all duration-500"
                 initial={{ scale: 0.8 }}
                 whileHover={{ scale: 1.2 }}
               />
 
               <div className="relative z-10">
                 <motion.div
-                  animate={{ 
+                  animate={{
                     y: [0, -10, 0],
                     rotate: [0, 5, -5, 0]
                   }}
-                  transition={{ 
-                    duration: 3, 
+                  transition={{
+                    duration: 3,
                     repeat: Infinity,
                     delay: index * 0.3
                   }}
@@ -127,7 +127,7 @@ export default function WhyChoose() {
                 </motion.div>
                 <motion.h3
                   whileHover={{ x: 5 }}
-                  className="text-2xl font-bold text-white mb-3 group-hover:text-green-400 transition-colors"
+                  className="text-2xl font-bold text-white mb-3 group-hover:text-blue-400 transition-colors"
                 >
                   {feature.title}
                 </motion.h3>

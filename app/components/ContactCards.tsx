@@ -9,7 +9,7 @@ export default function ContactCards() {
       title: 'Email Us',
       detail: 'Evercrestcommercialbrokers@gmail.com',
       note: 'We reply within 24 hours',
-      gradient: 'from-green-400 to-emerald-500',
+      gradient: 'from-blue-400 to-purple-500',
     },
     {
       icon: '📞',
@@ -49,11 +49,11 @@ export default function ContactCards() {
                 rotateY: 5,
                 z: 50
               }}
-              className="bg-gray-800/50 border border-green-500/30 rounded-2xl p-8 hover:border-green-500 transition-all group relative overflow-hidden text-center"
+              className="bg-gray-800/50 border border-blue-500/30 rounded-2xl p-8 hover:border-blue-500 transition-all group relative overflow-hidden text-center"
             >
               {/* Glow effect */}
               <motion.div
-                className="absolute inset-0 bg-green-500/0 group-hover:bg-green-500/20 blur-xl transition-all duration-500"
+                className="absolute inset-0 bg-blue-500/0 group-hover:bg-blue-500/20 blur-xl transition-all duration-500"
                 initial={{ scale: 0.8 }}
                 whileHover={{ scale: 1.2 }}
               />
@@ -74,12 +74,12 @@ export default function ContactCards() {
                   {method.icon}
                 </motion.div>
                 <motion.h3
-                  whileHover={{ scale: 1.1, color: '#4ade80' }}
-                  className="text-2xl font-bold text-white mb-3 group-hover:text-green-400 transition-colors"
+                  whileHover={{ scale: 1.1, color: '#3b82f6' }}
+                  className="text-2xl font-bold text-white mb-3 group-hover:text-blue-400 transition-colors"
                 >
                   {method.title}
                 </motion.h3>
-                <p className="text-green-400 mb-2 font-semibold">{method.detail}</p>
+                <p className="text-blue-400 mb-2 font-semibold">{method.detail}</p>
                 <p className="text-gray-400 text-sm">{method.note}</p>
               </div>
 

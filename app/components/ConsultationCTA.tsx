@@ -14,7 +14,7 @@ const consultationParticleAnimations = generateConsultationParticleAnimations();
 
 export default function ConsultationCTA() {
   return (
-    <section className="py-20 bg-gradient-to-r from-green-600/20 via-green-500/20 to-green-600/20 relative overflow-hidden">
+    <section className="py-20 bg-gradient-to-r from-blue-600/20 via-blue-500/20 to-blue-600/20 relative overflow-hidden">
       {/* Animated background elements */}
       <div className="absolute inset-0">
         {Array.from({ length: 15 }).map((_, i) => (
@@ -31,7 +31,7 @@ export default function ConsultationCTA() {
               repeat: Infinity,
               delay: i * 0.3,
             }}
-            className="absolute w-32 h-32 bg-green-500 rounded-full blur-3xl"
+            className="absolute w-32 h-32 bg-blue-500 rounded-full blur-3xl"
             style={{
               left: `${(i * 7) % 100}%`,
               top: `${(i * 10) % 100}%`,
@@ -69,11 +69,11 @@ export default function ConsultationCTA() {
           <motion.button
             whileHover={{ 
               scale: 1.1,
-              boxShadow: '0 0 40px rgba(74, 222, 128, 0.7)',
+              boxShadow: '0 0 40px rgba(59, 130, 246, 0.7)',
               y: -3
             }}
             whileTap={{ scale: 0.95 }}
-            className="bg-green-500 hover:bg-green-600 text-white px-10 py-5 rounded-xl font-bold text-lg transition-all relative overflow-hidden group"
+            className="bg-blue-500 hover:bg-blue-600 text-white px-10 py-5 rounded-xl font-bold text-lg transition-all relative overflow-hidden group"
           >
             <motion.span
               animate={{ x: [0, 5, 0] }}

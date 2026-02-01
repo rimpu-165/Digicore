@@ -16,7 +16,7 @@ const particleAnimations = generateParticleAnimations();
 export default function CTA() {
 
   return (
-    <section className="py-20 bg-gradient-to-r from-green-600/20 via-green-500/20 to-green-600/20 relative overflow-hidden">
+    <section className="py-12 sm:py-16 md:py-20 bg-gradient-to-r from-blue-600/20 via-purple-500/20 to-blue-600/20 relative overflow-hidden">
       {/* Animated background elements */}
       <div className="absolute inset-0">
         {Array.from({ length: 10 }).map((_, i) => (
@@ -33,7 +33,7 @@ export default function CTA() {
               repeat: Infinity,
               delay: i * 0.3,
             }}
-            className="absolute w-32 h-32 bg-green-500 rounded-full blur-3xl"
+            className="absolute w-16 h-16 sm:w-24 sm:h-24 md:w-32 md:h-32 bg-blue-500 rounded-full blur-3xl"
             style={{
               left: `${(i * 10) % 100}%`,
               top: `${(i * 15) % 100}%`,
@@ -54,7 +54,7 @@ export default function CTA() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, type: 'spring' }}
-            className="text-4xl md:text-5xl font-bold text-white mb-4"
+            className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 px-4"
           >
             Ready to grow with Evercrest Commercial Brokers?
           </motion.h2>
@@ -63,7 +63,7 @@ export default function CTA() {
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
-            className="text-xl text-gray-300 mb-8 max-w-2xl mx-auto"
+            className="text-base sm:text-lg md:text-xl text-gray-300 mb-8 max-w-2xl mx-auto px-4"
           >
             Join teams that rely on Evercrest Commercial Brokers for disciplined execution, transparent reporting, and reliable support.
           </motion.p>
@@ -71,11 +71,11 @@ export default function CTA() {
             <motion.button
               whileHover={{ 
                 scale: 1.1,
-                boxShadow: '0 0 40px rgba(74, 222, 128, 0.7)',
+                boxShadow: '0 0 40px rgba(59, 130, 246, 0.7)',
                 y: -3
               }}
               whileTap={{ scale: 0.95 }}
-              className="bg-green-500 hover:bg-green-600 text-white px-10 py-5 rounded-xl font-bold text-lg flex items-center gap-3 transition-all relative overflow-hidden group"
+              className="bg-blue-500 hover:bg-blue-600 text-white px-6 sm:px-8 md:px-10 py-4 sm:py-5 rounded-xl font-bold text-base sm:text-lg flex items-center justify-center gap-2 sm:gap-3 transition-all relative overflow-hidden group w-full sm:w-auto"
             >
               <motion.span
                 animate={{ x: [0, 5, 0] }}
@@ -96,12 +96,12 @@ export default function CTA() {
               <motion.button
                 whileHover={{ 
                   scale: 1.1,
-                  borderColor: '#4ade80',
-                  backgroundColor: 'rgba(74, 222, 128, 0.15)',
+                  borderColor: '#3b82f6',
+                  backgroundColor: 'rgba(59, 130, 246, 0.15)',
                   y: -3
                 }}
                 whileTap={{ scale: 0.95 }}
-                className="bg-transparent border-2 border-green-500 text-green-500 hover:bg-green-500/10 px-10 py-5 rounded-xl font-bold text-lg transition-all relative overflow-hidden"
+                className="bg-transparent border-2 border-blue-500 text-blue-500 hover:bg-blue-500/10 px-6 sm:px-8 md:px-10 py-4 sm:py-5 rounded-xl font-bold text-base sm:text-lg transition-all relative overflow-hidden w-full sm:w-auto"
               >
                 <motion.span
                   animate={{ opacity: [1, 0.7, 1] }}

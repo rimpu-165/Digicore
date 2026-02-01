@@ -19,7 +19,7 @@ export default function FAQHero() {
             repeat: Infinity,
             ease: 'easeInOut',
           }}
-          className="absolute top-20 left-20 w-72 h-72 bg-green-500 rounded-full blur-3xl"
+          className="absolute top-20 left-20 w-72 h-72 bg-blue-500 rounded-full blur-3xl"
         />
       </div>
 
@@ -35,10 +35,10 @@ export default function FAQHero() {
               initial={{ opacity: 0, x: -50 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              className="text-green-400 inline-block"
+              className="text-blue-400 inline-block"
               whileHover={{ 
                 scale: 1.05,
-                textShadow: '0 0 30px rgba(74, 222, 128, 0.8)'
+                textShadow: '0 0 30px rgba(59, 130, 246, 0.8)'
               }}
             >
               Frequently Asked Questions

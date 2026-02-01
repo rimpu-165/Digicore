@@ -17,6 +17,32 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans), Arial, Helvetica, sans-serif;
   overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Mobile-specific improvements */
+@media (max-width: 640px) {
+  body {
+    font-size: 16px;
+  }
+  
+  /* Ensure touch targets are at least 44x44px */
+  button, a, input[type="button"], input[type="submit"] {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  
+  /* Improve text readability on mobile */
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+  }
+  
+  /* Better spacing on mobile */
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
 }
 
 /* Smooth scrolling */
@@ -35,32 +61,38 @@ html {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, #4ade80, #22c55e);
+  background: linear-gradient(180deg, #3b82f6, #8b5cf6);
   border-radius: 10px;
   border: 2px solid #000000;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(180deg, #22c55e, #16a34a);
-  box-shadow: 0 0 10px rgba(74, 222, 128, 0.5);
+  background: linear-gradient(180deg, #2563eb, #7c3aed);
+  box-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
 }
 
 /* Animation utilities */
 @keyframes float {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateY(0px);
   }
+
   50% {
     transform: translateY(-20px);
   }
 }
 
 @keyframes pulse-glow {
-  0%, 100% {
-    box-shadow: 0 0 20px rgba(74, 222, 128, 0.3);
+
+  0%,
+  100% {
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
   }
+
   50% {
-    box-shadow: 0 0 40px rgba(74, 222, 128, 0.7);
+    box-shadow: 0 0 40px rgba(59, 130, 246, 0.7);
   }
 }
 
@@ -68,15 +100,19 @@ html {
   0% {
     background-position: -1000px 0;
   }
+
   100% {
     background-position: 1000px 0;
   }
 }
 
 @keyframes gradient-shift {
-  0%, 100% {
+
+  0%,
+  100% {
     background-position: 0% 50%;
   }
+
   50% {
     background-position: 100% 50%;
   }
@@ -86,6 +122,7 @@ html {
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(360deg);
   }
@@ -101,12 +138,10 @@ html {
 
 .animate-shimmer {
   animation: shimmer 3s linear infinite;
-  background: linear-gradient(
-    90deg,
-    transparent,
-    rgba(255, 255, 255, 0.1),
-    transparent
-  );
+  background: linear-gradient(90deg,
+      transparent,
+      rgba(255, 255, 255, 0.1),
+      transparent);
   background-size: 1000px 100%;
 }
 
@@ -121,7 +156,7 @@ html {
 
 /* Gradient text */
 .gradient-text {
-  background: linear-gradient(135deg, #4ade80, #22c55e, #4ade80);
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6, #3b82f6);
   background-size: 200% 200%;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -131,17 +166,17 @@ html {
 
 /* Glow effects */
 .glow-green {
-  box-shadow: 0 0 20px rgba(74, 222, 128, 0.3);
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
   transition: box-shadow 0.3s ease;
 }
 
 .glow-green:hover {
-  box-shadow: 0 0 40px rgba(74, 222, 128, 0.6);
+  box-shadow: 0 0 40px rgba(59, 130, 246, 0.6);
 }
 
 .glow-green-intense {
-  box-shadow: 0 0 30px rgba(74, 222, 128, 0.5),
-              0 0 60px rgba(74, 222, 128, 0.3);
+  box-shadow: 0 0 30px rgba(59, 130, 246, 0.5),
+    0 0 60px rgba(59, 130, 246, 0.3);
 }
 
 /* 3D Transform utilities */
@@ -161,36 +196,40 @@ html {
 
 /* Text shadow utilities */
 .text-shadow-glow {
-  text-shadow: 0 0 10px rgba(74, 222, 128, 0.5),
-               0 0 20px rgba(74, 222, 128, 0.3);
+  text-shadow: 0 0 10px rgba(59, 130, 246, 0.5),
+    0 0 20px rgba(59, 130, 246, 0.3);
 }
 
 .text-shadow-glow-intense {
-  text-shadow: 0 0 20px rgba(74, 222, 128, 0.8),
-               0 0 40px rgba(74, 222, 128, 0.5),
-               0 0 60px rgba(74, 222, 128, 0.3);
+  text-shadow: 0 0 20px rgba(59, 130, 246, 0.8),
+    0 0 40px rgba(59, 130, 246, 0.5),
+    0 0 60px rgba(59, 130, 246, 0.3);
 }
 
 /* Selection styling */
 ::selection {
-  background-color: rgba(74, 222, 128, 0.3);
+  background-color: rgba(59, 130, 246, 0.3);
   color: #ffffff;
 }
 
 ::-moz-selection {
-  background-color: rgba(74, 222, 128, 0.3);
+  background-color: rgba(59, 130, 246, 0.3);
   color: #ffffff;
 }
 
 /* Focus visible styling */
 *:focus-visible {
-  outline: 2px solid #4ade80;
+  outline: 2px solid #3b82f6;
   outline-offset: 2px;
   border-radius: 4px;
 }
 
 /* Smooth transitions for all interactive elements */
-button, a, input, textarea, select {
+button,
+a,
+input,
+textarea,
+select {
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
@@ -199,6 +238,7 @@ button, a, input, textarea, select {
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(360deg);
   }

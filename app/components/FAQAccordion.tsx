@@ -65,15 +65,15 @@ export default function FAQAccordion() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-50px' }}
               transition={{ delay: index * 0.1 }}
-              className="bg-gray-800/50 border border-green-500/30 rounded-2xl overflow-hidden hover:border-green-500 transition-all group"
+              className="bg-gray-800/50 border border-blue-500/30 rounded-2xl overflow-hidden hover:border-blue-500 transition-all group"
             >
               <motion.button
                 onClick={() => setOpenIndex(openIndex === index ? null : index)}
                 className="w-full px-6 py-5 flex items-center justify-between text-left"
-                whileHover={{ backgroundColor: 'rgba(74, 222, 128, 0.1)' }}
+                whileHover={{ backgroundColor: 'rgba(59, 130, 246, 0.1)' }}
               >
                 <motion.h3
-                  animate={{ color: openIndex === index ? '#4ade80' : '#ffffff' }}
+                  animate={{ color: openIndex === index ? '#3b82f6' : '#ffffff' }}
                   className="text-lg md:text-xl font-bold pr-4"
                 >
                   {faq.question}
@@ -81,7 +81,7 @@ export default function FAQAccordion() {
                 <motion.div
                   animate={{ rotate: openIndex === index ? 180 : 0 }}
                   transition={{ duration: 0.3 }}
-                  className="text-green-400 text-2xl flex-shrink-0"
+                  className="text-blue-400 text-2xl flex-shrink-0"
                 >
                   ▼
                 </motion.div>

@@ -30,7 +30,7 @@ export default function SignInForm() {
             repeat: Infinity,
             ease: 'easeInOut',
           }}
-          className="absolute top-20 left-20 w-72 h-72 bg-green-500 rounded-full blur-3xl"
+          className="absolute top-20 left-20 w-72 h-72 bg-blue-500 rounded-full blur-3xl"
         />
       </div>
 
@@ -50,8 +50,8 @@ export default function SignInForm() {
           >
             <Link href="/">
               <motion.div
-                whileHover={{ x: -5, color: '#4ade80' }}
-                className="flex items-center gap-2 text-green-400 cursor-pointer"
+                whileHover={{ x: -5, color: '#3b82f6' }}
+                className="flex items-center gap-2 text-blue-400 cursor-pointer"
               >
                 <span>←</span>
                 <span>Back to Home</span>
@@ -64,11 +64,11 @@ export default function SignInForm() {
             initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3 }}
-            className="bg-gray-800/50 border border-green-500/30 rounded-2xl p-8 hover:border-green-500 transition-all group relative overflow-hidden"
+            className="bg-gray-800/50 border border-blue-500/30 rounded-2xl p-8 hover:border-blue-500 transition-all group relative overflow-hidden"
           >
             {/* Glow effect */}
             <motion.div
-              className="absolute inset-0 bg-green-500/0 group-hover:bg-green-500/10 blur-xl transition-all duration-500"
+              className="absolute inset-0 bg-blue-500/0 group-hover:bg-blue-500/10 blur-xl transition-all duration-500"
               initial={{ scale: 0.8 }}
               whileHover={{ scale: 1.2 }}
             />
@@ -78,7 +78,7 @@ export default function SignInForm() {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.4 }}
-                className="text-4xl font-bold text-green-400 mb-2"
+                className="text-4xl font-bold text-blue-400 mb-2"
               >
                 Welcome Back
               </motion.h1>
@@ -100,15 +100,15 @@ export default function SignInForm() {
                 >
                   <label className="block text-white mb-2 font-semibold">Email Address</label>
                   <div className="relative">
-                    <span className="absolute left-4 top-1/2 -translate-y-1/2 text-green-400 text-xl">
+                    <span className="absolute left-4 top-1/2 -translate-y-1/2 text-blue-400 text-xl">
                       📧
                     </span>
                     <motion.input
                       type="email"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      whileFocus={{ scale: 1.02, boxShadow: '0 0 20px rgba(74, 222, 128, 0.3)' }}
-                      className="w-full bg-gray-900/50 border-2 border-green-500/30 rounded-xl px-6 py-4 pl-12 text-white focus:border-green-500 focus:outline-none transition-all"
+                      whileFocus={{ scale: 1.02, boxShadow: '0 0 20px rgba(59, 130, 246, 0.3)' }}
+                      className="w-full bg-gray-900/50 border-2 border-blue-500/30 rounded-xl px-6 py-4 pl-12 text-white focus:border-blue-500 focus:outline-none transition-all"
                     />
                   </div>
                 </motion.div>
@@ -123,15 +123,15 @@ export default function SignInForm() {
                     <label className="block text-white font-semibold">Password</label>
                     <Link href="#">
                       <motion.span
-                        whileHover={{ color: '#4ade80' }}
-                        className="text-green-400 text-sm cursor-pointer"
+                        whileHover={{ color: '#3b82f6' }}
+                        className="text-blue-400 text-sm cursor-pointer"
                       >
                         Forgot your password?
                       </motion.span>
                     </Link>
                   </div>
                   <div className="relative">
-                    <span className="absolute left-4 top-1/2 -translate-y-1/2 text-green-400 text-xl">
+                    <span className="absolute left-4 top-1/2 -translate-y-1/2 text-blue-400 text-xl">
                       🔒
                     </span>
                     <motion.input
@@ -139,15 +139,15 @@ export default function SignInForm() {
                       placeholder="Enter your password"
                       value={formData.password}
                       onChange={(e) => setFormData({ ...formData, password: e.target.value })}
-                      whileFocus={{ scale: 1.02, boxShadow: '0 0 20px rgba(74, 222, 128, 0.3)' }}
-                      className="w-full bg-gray-900/50 border-2 border-green-500/30 rounded-xl px-6 py-4 pl-12 pr-12 text-white placeholder-gray-400 focus:border-green-500 focus:outline-none transition-all"
+                      whileFocus={{ scale: 1.02, boxShadow: '0 0 20px rgba(59, 130, 246, 0.3)' }}
+                      className="w-full bg-gray-900/50 border-2 border-blue-500/30 rounded-xl px-6 py-4 pl-12 pr-12 text-white placeholder-gray-400 focus:border-blue-500 focus:outline-none transition-all"
                     />
                     <motion.button
                       type="button"
                       onClick={() => setShowPassword(!showPassword)}
                       whileHover={{ scale: 1.2 }}
                       whileTap={{ scale: 0.9 }}
-                      className="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 hover:text-green-400"
+                      className="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 hover:text-blue-400"
                     >
                       {showPassword ? '👁️' : '👁️‍🗨️'}
                     </motion.button>
@@ -162,11 +162,11 @@ export default function SignInForm() {
                   transition={{ delay: 0.8 }}
                   whileHover={{ 
                     scale: 1.05,
-                    boxShadow: '0 0 30px rgba(74, 222, 128, 0.6)',
+                    boxShadow: '0 0 30px rgba(59, 130, 246, 0.6)',
                     y: -2
                   }}
                   whileTap={{ scale: 0.95 }}
-                  className="w-full bg-gradient-to-r from-green-500 to-green-400 text-white py-4 rounded-xl font-bold text-lg transition-all relative overflow-hidden"
+                  className="w-full bg-gradient-to-r from-blue-500 to-blue-400 text-white py-4 rounded-xl font-bold text-lg transition-all relative overflow-hidden"
                 >
                   <motion.span
                     animate={{ x: [0, 5, 0] }}
@@ -193,8 +193,8 @@ export default function SignInForm() {
                 Don't have an account?{' '}
                 <Link href="/signup">
                   <motion.span
-                    whileHover={{ color: '#4ade80', scale: 1.1 }}
-                    className="text-green-400 font-semibold cursor-pointer"
+                    whileHover={{ color: '#3b82f6', scale: 1.1 }}
+                    className="text-blue-400 font-semibold cursor-pointer"
                   >
                     Sign up here
                   </motion.span>

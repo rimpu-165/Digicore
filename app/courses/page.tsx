@@ -8,7 +8,7 @@ export default function CoursesPage() {
   const courses = [
     {
       id: 1,
-      title: 'DigiCore SD Pro V12 - Advanced Trading Software',
+      title: 'Evercrest Trading Pro V12 - Advanced Trading Software',
       discount: '37% OFF',
       level: 'Intermediate to Advanced',
       rating: 4.8,
@@ -27,11 +27,11 @@ export default function CoursesPage() {
       price: 29999,
       originalPrice: 47000,
       image: '💻',
-      gradient: 'from-green-500/30 to-blue-500/30',
+      gradient: 'from-blue-500/30 to-purple-500/30',
     },
     {
       id: 2,
-      title: 'Stock Market Mastery with DigiCore',
+      title: 'Stock Market Mastery with Evercrest',
       discount: '62% OFF',
       level: 'Beginner to Advanced',
       rating: 4.9,
@@ -98,9 +98,9 @@ export default function CoursesPage() {
     <main className="min-h-screen bg-black">
       <Header activePage="Courses" />
       <CoursesHero />
-      <section className="py-20 bg-gradient-to-b from-black to-gray-900">
-        <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <section className="py-12 sm:py-16 md:py-20 bg-gradient-to-b from-black to-gray-900">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
             {courses.map((course, index) => (
               <CourseCard key={course.id} course={course} index={index} />
             ))}

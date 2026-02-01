@@ -46,11 +46,11 @@ export default function ContactInfoCards() {
                 rotateY: 5,
                 z: 50
               }}
-              className="bg-gray-800/50 border border-green-500/30 rounded-2xl p-6 hover:border-green-500 transition-all text-center group relative overflow-hidden"
+              className="bg-gray-800/50 border border-blue-500/30 rounded-2xl p-6 hover:border-blue-500 transition-all text-center group relative overflow-hidden"
             >
               {/* Glow effect */}
               <motion.div
-                className="absolute inset-0 bg-green-500/0 group-hover:bg-green-500/20 blur-xl transition-all duration-500"
+                className="absolute inset-0 bg-blue-500/0 group-hover:bg-blue-500/20 blur-xl transition-all duration-500"
                 initial={{ scale: 0.8 }}
                 whileHover={{ scale: 1.2 }}
               />
@@ -70,13 +70,13 @@ export default function ContactInfoCards() {
                 >
                   {method.icon}
                 </motion.div>
-                <h3 className="text-xl font-bold text-white mb-3 group-hover:text-green-400 transition-colors">
+                <h3 className="text-xl font-bold text-white mb-3 group-hover:text-blue-400 transition-colors">
                   {method.title}
                 </h3>
                 {method.company && (
-                  <p className="text-green-400 mb-2 font-semibold">{method.company}</p>
+                  <p className="text-blue-400 mb-2 font-semibold">{method.company}</p>
                 )}
-                <p className="text-green-400 mb-2 font-semibold">{method.info}</p>
+                <p className="text-blue-400 mb-2 font-semibold">{method.info}</p>
                 {method.note && (
                   <p className="text-gray-400 text-sm">{method.note}</p>
                 )}
